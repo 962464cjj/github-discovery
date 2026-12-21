@@ -374,19 +374,16 @@
       "facet": "tech",
       "topics": [
         "android",
-        "ios",
         "macos",
         "flutter",
         "react-native",
         "electron",
         "tauri",
-        "swiftui",
         "jetpack-compose",
         "desktop-app",
         "windows"
       ],
       "keywords": [
-        "ios",
         "android",
         "macos",
         "mac app",
@@ -399,7 +396,6 @@
         "tauri",
         "menu bar",
         "menubar",
-        "swiftui",
         "jetpack compose",
         "expo",
         "cross-platform app",
@@ -413,6 +409,62 @@
       ],
       "streamTopics": [
         "android"
+      ]
+    },
+    {
+      "id": "ios",
+      "label": "iOS",
+      "domain": "dev",
+      "facet": "tech",
+      "topics": [
+        "ios",
+        "swiftui",
+        "swift",
+        "iphone",
+        "ipad",
+        "trollstore",
+        "jailbreak",
+        "theos",
+        "xcode",
+        "uikit",
+        "app-store",
+        "sideloading",
+        "ipa",
+        "objective-c"
+      ],
+      "keywords": [
+        "ios",
+        "iphone",
+        "ipad",
+        "swiftui",
+        "swift app",
+        "uikit",
+        "xcode",
+        "trollstore",
+        "jailbreak",
+        "theos",
+        "sideload",
+        "ipa",
+        "app store",
+        "dynamic island",
+        "live activity",
+        "widgetkit",
+        "healthkit",
+        "coreml",
+        "visionos",
+        "watchos",
+        "tvos"
+      ],
+      "zh": [
+        "苹果手机",
+        "巨魔",
+        "越狱",
+        "侧载",
+        "灵动岛"
+      ],
+      "streamTopics": [
+        "ios",
+        "swiftui"
       ]
     },
     {
@@ -1325,10 +1377,10 @@
     "学习与研究": "learning"
   },
   "languageHints": {
-    "Swift": "apps",
+    "Swift": "ios",
     "Kotlin": "apps",
     "Dart": "apps",
-    "Objective-C": "apps",
+    "Objective-C": "ios",
     "HTML": "frontend",
     "CSS": "frontend",
     "Vue": "frontend",
