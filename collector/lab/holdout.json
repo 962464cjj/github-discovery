@@ -386,7 +386,7 @@
   "description": "Run iOS apps without actually installing them!",
   "language": "Swift",
   "topics": [],
-  "label": "apps"
+  "label": "ios"
  },
  {
   "fullName": "interplains/Zero-Breach-Toolkit",
