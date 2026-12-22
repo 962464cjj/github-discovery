@@ -1115,9 +1115,9 @@
     "at": "2026-10-30T13:49:17.238303+08:00"
   },
   "mnfst/awesome-free-llm-apis": {
-    "hash": "259d6f3fad6f83cb8cea999a00c1acdf114b81f489d71afec117cfb4e608e06f",
-    "summary": "永久免费LLM API （ API密钥）列表",
-    "at": "2026-10-30T13:49:17.238303+08:00"
+    "hash": "94250d79b3c7ac1ac20ab4fef403dd21c2127969982866dede8fc1194733255f",
+    "summary": "永久免费 LLM API 列表（API 密钥）",
+    "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "kushagrasinghx/BitChord": {
     "hash": "33fb10acfe83840734d42c58a2d1bcd4bc3c31621e9b76d224284042affb6a6f",
@@ -5490,9 +5490,9 @@
     "at": "2026-11-10T15:30:16.144330+08:00"
   },
   "opendataloader-project/opendataloader-pdf": {
-    "hash": "8fab9bcdf1889148b0f9c9176193874e0d9a0917c01dc57dd8b4f5b08cfd144d",
-    "summary": "适用于人工智能就绪数据的PDF解析器。自动化PDF辅助功能。开源。",
-    "at": "2026-11-10T15:30:16.144330+08:00"
+    "hash": "0692d6455f5d16b8a4dc39117288fbc954407a979a31a259f5e6380b4bd580a2",
+    "summary": "适用于 AI 就绪数据的 PDF 解析器。开源。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "sundowndev/phoneinfoga": {
     "hash": "959adbe49b5f269e9d20ad7223c8f0d13cb1ea12d3c4dc78db81436bf94780fc",
@@ -9075,9 +9075,9 @@
     "at": "2026-12-16T03:40:06.334423+08:00"
   },
   "LewisOrton/tailremote": {
-    "hash": "470970248bb70d97e0af1296c6426540d73038de2395ca5a9f5c1a1c29898843",
-    "summary": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Omarchy），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
-    "at": "2026-12-16T03:40:06.334423+08:00"
+    "hash": "51a117f71f4fcab73fa5ebf73259efbe59c393bd42bdfefea6279e7ef7281abd",
+    "summary": "最快的远程桌面。0.5 MB 原生主机（macOS · Windows · Linux），超低延迟，流畅如丝，通过 Tailscale 和局域网连接。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "walidboulanouar/freefall": {
     "hash": "0970d2af95190d59881521df959967d28d5c1d9f400813ca621125fe93d3ab62",
@@ -9435,9 +9435,9 @@
     "at": "2026-12-17T14:09:12.192527+08:00"
   },
   "MengTo/Skills": {
-    "hash": "410d49d0061fefb93bbc35f73bc9992b349f7a7fce7f9f45b0ee8ef8fdd06559",
-    "summary": "面向使用 Codex、Claude、Cursor 和其他 AI 编程智能体的设计师和开发人员的智能体技能",
-    "at": "2026-12-17T14:09:12.192527+08:00"
+    "hash": "6131e6f7214f940e4bcf94d6632987c7b3a2f27a4e0e6eda4d739a7126866ffb",
+    "summary": "面向使用 Codex、Claude、Cursor 和其他 AI 编程智能体的设计师和开发人员的智能体技能。在 DesignCode，我教授使用 AI 工具构建应用和游戏的课程。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "herdrdev/herdr-core": {
     "hash": "6c7c02437d08e4509dffaee28d8ed4bd480de81233be8424cfec0412e0ba6e17",
@@ -9543,5 +9543,170 @@
     "hash": "f7104ba675a6156d6c6b9a3582821f34ed0fce1cb8c66d92bfe680322316a7dd",
     "summary": "Topaz Video Enhance Ai 4；适用于 Windows 桌面的 AI 视频升频和修复；源感知型 4K 和 8K 尺寸调整、去隔行、降噪和锐化处理。后期制作和档案修复团队。",
     "at": "2026-12-20T13:19:51.903083+08:00"
+  },
+  "openhackai/OpenHack": {
+    "hash": "e218756dcec56d932005fc65f1948238b54601a6d7680fd39ecdfffda2dc34a9",
+    "summary": "排名第一的开源渗透测试工具",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "NVIDIA/garak": {
+    "hash": "f58863557c235e21b091edd2f5bd1de8f344548f80a111c9dcdb1ee6f427fd85",
+    "summary": "LLM 漏洞扫描器",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "hash": "ba9a3d35f4c1e6015fd0ea5af72d8aa0e843a58b40816346c81e7aa184f816d9",
+    "summary": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "wilsonfreitas/awesome-quant": {
+    "hash": "ddd6818dc11a4c1c152d40a2971f00db879030ba353f6330aff8d23e22bce65e",
+    "summary": "为量化分析师（量化金融）精心挑选的超赞库、包和资源清单",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "ESPARGOS/esp-sdr": {
+    "hash": "b91c7b00b7cabb3a36c7cfcb89c8e41ac4aa9c468d07f87c6ead1b1a1fafdc69",
+    "summary": "ESP-SDR 使用 ESP32 系列芯片的未记录原始 I/Q 捕获功能，将其转换为（低占空比）软件定义无线电",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "lcy362/agnes-video-generator": {
+    "hash": "51020079c581e8683ea8292e298548561f922e58449c24de700baa79e2b8e59a",
+    "summary": "免费 AI 视频生成器——开源且自托管。将文本 / 图像转换为 4–12 秒的 720P 短片和多镜头故事，并提供免费的 TTS 旁白 + 字幕。无需订阅，无水印，无需 GPU。由 Agnes AI 提供技术支持。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "SillyTavern/SillyTavern": {
+    "hash": "5afdb4d63dc5c8cb9701534633f2174c0d76bb379e26d2ce96959a6ebe5db67b",
+    "summary": "面向高级用户的 LLM 前端。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "omlahore/RemoveMacAI": {
+    "hash": "d00667453b137105aa149bf044bba222e99ff98fcbbe9173320e1c06030a5fc0",
+    "summary": "在你的 Mac 上关闭 Apple Intelligence 并删除其模型。针对分析、广告和弹出窗口的可选调整。原生应用和命令行界面，每项更改都可以撤销。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "meshery/meshery": {
+    "hash": "fd9db2e56a9dc40dcd4c03615d11d08b74915d346bc59a88369c647cc387a65c",
+    "summary": "Meshery，云原生管理器",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "builtbybel/Bloatynosy": {
+    "hash": "3521c531470fc551cb9d8aab79722e566dc6ef70dfa4d99f4a94741dc2a75d2d",
+    "summary": "Windows 瘦身工具。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "onomondo/onomondo-uicc": {
+    "hash": "af84bdb565a4a55edada951767d9a5422e2991d5a2ac12f2ee8b0818f069c1be",
+    "summary": "Onomondo UICC——SIM/UICC/USIM 的软件实现",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "yashoncode/meetube": {
+    "hash": "3b5bfc00143fdb1bf7d51e55f5ddc7e5644b177fb2600335b3975fda5f65d081",
+    "summary": "MeeTube：一款将 YouTube 和 YouTube Music 客户端融于一体的现代化应用，采用美观的“液态玻璃”用户界面。在安卓手机、电视和 Android Auto 上，无广告、后台播放、同步歌词和 4K 下载。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "tesseract-ocr/tesseract": {
+    "hash": "162c15955e40d9cc2a04a458578b92f82936880bd9bbc22a5cc0da8ca534eeee",
+    "summary": "Tesseract 开源 OCR 引擎（主存储库）",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "ClassicOldSong/Apollo": {
+    "hash": "4952b375caf6e1e2bc91cec1e007a7710b3b60e96d188c2f1c87dc1fbff5363c",
+    "summary": "Sunshine fork - 以客户端设备的原始分辨率进行直播的最简单方式",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "apache/maka": {
+    "hash": "8e0d7e512ccd1e44fdf135d7d464e13b7943dd2a090973c345e69d771c0fe24d",
+    "summary": "Apache Maka（孵化中）是一个高性能的智能体工作空间，可完整记录其所做的一切。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "xororz/local-dream": {
+    "hash": "e4a2c41cb7b312e400566d318f8bbb5c03cc95e7140b8fbd89d57edf139d91a6",
+    "summary": "在搭载骁龙 NPU 加速的安卓设备上运行 Stable Diffusion。还支持 CPU/GPU 推理。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "anshpay/simbox": {
+    "hash": "9d7ee1821ee603de2126c5a8de78d3b308aea44b35dd611c5028cb95085137f2",
+    "summary": "适用于移动和苹果开发的开源执行架构：Linux x86sim/KVM/Android、出站 Mac/ 设备网格、策略路由、.simtrace/.simstate 和可视化扫描。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "hash": "f8708b27a0769488f0106c4f6a7febe62a5f365e76ec3b4aa0cd402a4bdb53fa",
+    "summary": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级别的触摸用户体验、启动图像和双系统启动指南",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "Bndrwe/bob": {
+    "hash": "5a5707e38669ea81b5de1e7d80b5210a627ee3bef279223e61750096f825cd44",
+    "summary": "面向 AI 智能体的 3D 建模、光照和路径追踪。在 31 个基准部件上，平均速度比 Blender 快 194 倍。一个 1.11 MB 的文件，无依赖项。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "stencil-hq/tern": {
+    "hash": "b00caab1744576f5a2aa605edc963b400d9aa367a1dc50e29ec5ca339e31aea5",
+    "summary": "⌥ 终端，已连接工作区。由 Stencil Labs 构建。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "hash": "54e9862338b0e6742d290b6d6cb0c075e2608bf7b004e64ff5cc094a1845ec67",
+    "summary": "动漫 AI 图片和视频生成器：创建动漫角色，与他们聊天，并在浏览器中直接获得动漫风格的图片。这不是流媒体网站。18+。快来试试：https://dchai.in/g/github.com/ss",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "Rover1218/PixelPerch": {
+    "hash": "da43a4d52d2c966fa57fd8bcd2ee471ab7723361d29f68210bf74fb42c08f0d0",
+    "summary": "适用于 Windows 11 和 Windows 10（x64 和 ARM64）的灵动岛和玻璃坞站（任务栏替代品）：音乐、日历、文件架、剪贴板等。一个用 Rust 编写的小文件。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+    "hash": "8e82764b3fd3fa7c7a440948c0ce1d16ab7b35af28f7180cfb01cdfb1cac9c81",
+    "summary": "面向成年人（18+）的无审查 AI 图像和视频生成器。设计一个写实或动漫角色，然后在聊天中直接获取他们的照片和短视频。无需 GPU，无需设置。免费开始：https://dchai.in/g/github.com/sn",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
+    "hash": "1692c6be184a56a0605c208576fb38a87046504b17e45360db76e244accbeb73",
+    "summary": "AI 女友照片和视频生成器：创建你自己的 AI 女友或男友，与他们聊天，并要求他们提供定制照片和短视频。写实或动漫风格，无审查，仅限 18 岁以上人士。免费开始：https://dchai.in/g/github.com/sn",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "Sudhendra/pretrain-index": {
+    "hash": "2449bfe0f56bb9043b3e689d6cf1481a8b9d54be58ae426683e6d25611c908af",
+    "summary": "以 Markdown 为先的预训练知识库和精简图：354 个规范、1,450 条边、24 个前沿实验室集群、1,104 个实时验证来源、REST/Scalar API 和 MCP",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "chen9965/shift": {
+    "hash": "882188819142bbfd1b54a17b4860a366b150c37bb8031d70e8243291bfc426a7",
+    "summary": "开源编程智能体工具。并行运行相互竞争的补丁，独立设计测试，并在 Git 工作树中比较差异。CLI、MCP 服务器、网页和桌面。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "erlansandi76/AI-Futa-Manhwa-Generator": {
+    "hash": "2fa3dfb2dd6d9d33e23103d2d8841fb53f5b299ee92e0f41113201351e93f356",
+    "summary": "无审查 AI 双性 &漫画角色生成器：动漫或网络漫画风格的跨性别和双性成人角色，提供聊天、图片和短视频。仅限 18 岁以上。快来试试：https://dchai.in/g/github.com/tn",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "arkanapatrick/AI-Waifu-Generator": {
+    "hash": "33d95004a3933ed83a228e400c48ea3ee9e706c33aa71b089ddeae7a535ded86",
+    "summary": "AI 老婆生成器：创造一个会聊天、记得你并发送图片的动漫女友（或老公）。这不是流媒体网站或 API，无需代码。18+。免费开始：https://dchai.in/g/github.com/ss",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "RitOnchain/opentick": {
+    "hash": "49f9398afc54216325a755b35b05ce12fe43c882e3a427682a9139f587a531a2",
+    "summary": "开源的 TradingView 替代品，采用单个原生二进制文件，使用 Anthropic 的 Rattle 编写。130 KB UI，约 8 MB RAM，0 个依赖项。无需注册，无需 API 密钥。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "mirabase/mirabase": {
+    "hash": "b4ab699a739b3db2446b3e488815fe7868abb09cc269db9719e65c86d811c24c",
+    "summary": "面向 AI 智能体和团队的开源上下文系统。具备记忆等功能的 Agentic Dropbox：人员和智能体共享版本化文件和知识，每个智能体都能获得与其任务相关的引用上下文。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "LEXUGE/robotic": {
+    "hash": "de6cdf9f8cf497c8e4ded692e32dc237ebb09db248cd64c46e6875990c294eb5",
+    "summary": "拦截已知的 Anthropic 来源网络",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "aisite209-dev/ai-model": {
+    "hash": "2dabcfe86ed9d2821e3496b5c0443f4d6a9edf2b63d7dca5314b9074d5f8699b",
+    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/adult-ai-generators。https://undressher.ai/",
+    "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "DanielOu1208/stardive": {
+    "hash": "8c91bd677211425ef0a25298d4462102eaa69fa598abbf1c0fdb3f711ea0101f",
+    "summary": "语音驱动的智能体，实时操作 iPhone，在手机上运行。",
+    "at": "2026-12-22T14:51:42.329837+08:00"
   }
 }
