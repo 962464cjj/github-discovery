@@ -6120,9 +6120,9 @@
     "at": "2026-11-12T15:25:57.068836+08:00"
   },
   "HuskerMinion/techo5": {
-    "hash": "d281087bbd8c89f03cca49ac4760af2994e5c5caea392442d94bf2e59f7f5243",
-    "summary": "适用于第 1 代和第 2 代 Echo Show 5 的开源固件：使用 Alpine Linux 取代 Android，不含 Alexa。一款本地 Home Assistant 语音卫星，配备专属触摸屏、设备内置唤醒词、SSH 和 A/B 无线更新。",
-    "at": "2026-11-12T15:25:57.068836+08:00"
+    "hash": "f31f153d7536fdd1a4057d4e3a73b09c5e1f65efe5ecea3e18697e034012a590",
+    "summary": "适用于亚马逊 Echo Show、Echo Spot 和其他智能显示器的开放固件：使用 Alpine Linux 取代 Fire OS，不含 Alexa。一款本地 Home Assistant 语音卫星设备，配备专属触摸屏、设备内置唤醒词以及经过签名的 A/B 更新。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
   },
   "HKUDS/CLI-Anything": {
     "hash": "16bea497cd1c27512f1b9d4e0d2fb3eb17c66c9d7e58d7d538219e7bdcc55b2c",
@@ -7550,9 +7550,9 @@
     "at": "2026-11-20T15:29:56.243932+08:00"
   },
   "tianma-if/edgeever": {
-    "hash": "42a12180198303a93cd9e6a2e18352e3501c7a553d40784885c87c8ad5fdfa33",
-    "summary": "原生 AI 笔记应用，Evernote/Obsidian 的替代品。即时跨平台同步，丰富的笔记（表格、思维导图、图表、海报），网页剪辑器和 MCP。在 Cloudflare 或 Docker 上 100% 免费。",
-    "at": "2026-11-20T15:29:56.243932+08:00"
+    "hash": "518b8f86c7ff775d6dd4bf2693690554b680bed327a690cd60d33a27e8033e0c",
+    "summary": "AI 原生笔记应用，Notion/Obsidian/Evernote 的替代品。即时跨平台同步，丰富的笔记功能（表格、白板、思维导图、图表、海报），网页剪辑工具和 MCP。在 Cloudflare 或 Docker 上 100% 免费。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
   },
   "wshobson/agents": {
     "hash": "850a158b41e5628d63445ea2e23f37a9ac03d0140af38d4097620cdc2fdad8eb",
@@ -8790,9 +8790,9 @@
     "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "tiann/iDroid": {
-    "hash": "0e6641e08a4a67c4e9791dc4dd7122098e9461b7fd2e221ac0cbe57da4b243b7",
-    "summary": "打开一个应用。你正在使用 iOS 系统。",
-    "at": "2026-12-10T22:36:55.847989+08:00"
+    "hash": "58c828c3c7a1634834c894fd17f177811abe7e153bc70f8555538b626d0a8808",
+    "summary": "在普通应用中，在 Android 上原生运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需 Root，无需模拟。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
   },
   "51bodila/quant-trading-math": {
     "hash": "80c55a4907103de1d31ded32d9223074558a942e0ec9c1a529d9560b19b662b4",
@@ -9635,9 +9635,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "Bndrwe/bob": {
-    "hash": "5a5707e38669ea81b5de1e7d80b5210a627ee3bef279223e61750096f825cd44",
-    "summary": "面向 AI 智能体的 3D 建模、光照和路径追踪。在 31 个基准部件上，平均速度比 Blender 快 194 倍。一个 1.11 MB 的文件，无依赖项。",
-    "at": "2026-12-22T14:51:42.329837+08:00"
+    "hash": "328bae4df0a5fc505b893f73ec6b2ba420e070a136579e9f220c8c335a738261",
+    "summary": "一款面向 AI 智能体的 3D 建模、光照和渲染引擎。一个 1.16 MB 的文件，无依赖项。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
   },
   "stencil-hq/tern": {
     "hash": "b00caab1744576f5a2aa605edc963b400d9aa367a1dc50e29ec5ca339e31aea5",
@@ -9690,9 +9690,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "mirabase/mirabase": {
-    "hash": "b4ab699a739b3db2446b3e488815fe7868abb09cc269db9719e65c86d811c24c",
-    "summary": "面向 AI 智能体和团队的开源上下文系统。具备记忆等功能的 Agentic Dropbox：人员和智能体共享版本化文件和知识，每个智能体都能获得与其任务相关的引用上下文。",
-    "at": "2026-12-22T14:51:42.329837+08:00"
+    "hash": "4b7d08f806e69ab985a9ab3c3268a3f4e1cc33b3e77b9bf436a65fb81179717f",
+    "summary": "为你的智能体提供精确的上下文。Mirabase 是一款面向 AI 智能体的开源上下文系统，即智能体 Dropbox：文件输入，上下文输出。Context Compiler 将版本化文件、可搜索知识和长期记忆转换为每个任务一个带引用、有令牌预算的上下文包。Claude Code、Codex、Cursor 和任何 MCP 客户端共享一个空间。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
   },
   "LEXUGE/robotic": {
     "hash": "de6cdf9f8cf497c8e4ded692e32dc237ebb09db248cd64c46e6875990c294eb5",
@@ -9708,5 +9708,145 @@
     "hash": "8c91bd677211425ef0a25298d4462102eaa69fa598abbf1c0fdb3f711ea0101f",
     "summary": "语音驱动的智能体，实时操作 iPhone，在手机上运行。",
     "at": "2026-12-22T14:51:42.329837+08:00"
+  },
+  "NVIDIA/NOCA": {
+    "hash": "62ce4642091937cd9d1d5f22f9a99e9a82fcc7986a85e0a166d185a3c882a9f2",
+    "summary": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用智能体和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "1jehuang/jcode": {
+    "hash": "2e74ee85b401f5a540a639ec561826c6e429b99ac2c81d8f2e354c10f7759acd",
+    "summary": "高性能编程智能体工具，使用 Rust 编写，专为繁重的多智能体开发工作流而打造",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "twbs/bootstrap": {
+    "hash": "b1df20ffb9911750d0c906e055aa36208fe7ab1682511f16b296fb9eb136604c",
+    "summary": "最受欢迎的 HTML、CSS 和 JavaScript 框架，用于在网络上开发响应式、移动优先的项目。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "earendil-works/pi": {
+    "hash": "26afd3ad0de656d052b53d7a56c16e96317113c77ea8f8e9a86d7ce1e8da3fdf",
+    "summary": "AI 智能体工具包：统一的 LLM API、智能体循环、TUI、编程智能体 CLI",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "Jakubantalik/transitions.dev": {
+    "hash": "923266ae9f76a639e5d3568c4f2eb20607866e79eabf97fe29db175fa5056e13",
+    "summary": "UI Motion Agent 是一个包含 43 多种精心设计的转场效果的库，这项技能非常适合你的工作流程。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "vitejs/vite": {
+    "hash": "8e2037ed4c7a3e94b93181c63d09c71a083bf694c4b3e718fa3a350aa808ea02",
+    "summary": "新一代前端工具。速度超快！",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "IPADS-SAI/Mobiinfer-Android": {
+    "hash": "e1cd4371a8530b89fa4ecfcc25abb2f2990d2c7f8259c069b9f4d90b81473daa",
+    "summary": "一款适用于 Android 的设备端 AI 推理引擎，支持跨 NPU、GPU 和 CPU 后端的超大规模 MoE 和多模态模型，并针对 Qualcomm Hexagon NPU 进行了优化。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "dani-garcia/vaultwarden": {
+    "hash": "ed777c0c8b44ef24959a068cbe50099184bc21a9c144bdd723d2f853aef2972c",
+    "summary": "使用 Rust 编写的非官方 Bitwarden 兼容服务器，原名为 bitwarden_rs",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "QwenLM/Qwen3-TTS": {
+    "hash": "eb0ec4fbaf82280f203da12ea5ecea951e8ea520a36d485f4988c66311d23eb3",
+    "summary": "Qwen3-TTS 是由阿里巴巴集团 Qwen 团队开发的开源 TTS 模型系列，支持稳定、富有表现力和流式语音生成、自由形式的语音设计以及逼真的语音克隆。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "sirkirby/unifi-mcp": {
+    "hash": "eb668dce1ada6c0ac325b18611ebe82e1f93f3c11c9dc72862fdbe7748bc8136",
+    "summary": "适用于 UniFi 系列应用、Network、Protect 和 Access 的 MCP 服务器和 Graph API",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "ZSeven-W/op-studio": {
+    "hash": "04a5be5afb5f2d2d596bfcd4b66439ea4112dec18ff647a0ec1a1421ad2f3d9e",
+    "summary": "OP Studio（前身为 OpenPencil）是一款开源的 AI 原生编辑器，用于矢量设计、原型和可编辑 3D 场景。使用 Rust 和 Jian 构建，内置 MCP 服务器并支持 GLB 导出。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "openai/codex-plugin-cc": {
+    "hash": "7b8b598e675f551cf64422d3915eab801f262bcb990a70ca3583b9c1e301aa57",
+    "summary": "使用 Claude Code 的 Codex 来审核代码或委派任务。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "anilbeesetti/nextplayer": {
+    "hash": "a69806fc71f2c936c930635c403c340ffddc6c301bec55326b1677f2b24d430c",
+    "summary": "Android 原生视频播放器",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "AOMediaCodec/SVT-AV2": {
+    "hash": "df56e4c3aa627ed43ea5abffce52c1923e06f4f544871ca7883c8ad9409cab6b",
+    "summary": "SVT-AV2 是一款开源软件编码器，用于开放媒体联盟 (AOMedia) 的视频编码格式 AV2。它由编码器库和命令行应用组成，两者均名为 svtav2。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "NVIDIA/cutlass": {
+    "hash": "68826f65e98e7cbb16d7d43b1a3af0c3b141585c673d58e7c59c170238fd8197",
+    "summary": "用于高性能线性代数的 CUDA 模板和 Python DSL",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "winsw/winsw": {
+    "hash": "b2b34cc4fd7d83893e800c296ad0ecf66b110afdf9481559b343d34109c6addf",
+    "summary": "一款包装器可执行文件，可将任何可执行文件作为 Windows 服务运行，采用宽松许可。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "guardianproject/orbot-android": {
+    "hash": "e0b3f031e816ce075348b4cf608d140b9f8d12b01325bae355327dd15f3c99f4",
+    "summary": "Orbot：Android 版 Tor 的 Github 主页（也提供 GitLab 版本！）",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "nissl-lab/npoi": {
+    "hash": "c6a2b1ebec26a67565a5abacc9abe6f36fef781f4c16bbb97f47a598ec7047ee",
+    "summary": "一个无需安装 Microsoft Office 即可读取 / 写入 Office 格式的 .NET 库。无需 COM+，无需互操作。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "twigphp/Twig": {
+    "hash": "5a62d33bd4048b6cb2b5340a5c4418cbe251de2354916440cb1148b3e4604ad3",
+    "summary": "Twig，适用于 PHP 的灵活、快速且安全的模板语言",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "codeWithNitish01/OpenUltron": {
+    "hash": "a7359ee6e616e5dab29ea6bb3065c357d286008a785e82356b98cc17192938a1",
+    "summary": "你专属的语音 AI 助手，适用于 Windows 和 Android，免费。你可以与它交谈，也可以让 Pilot 为你使用你的电脑或手机。在执行任何有风险的操作之前都会征求你的意见。免费的 AI 密钥或完全离线。开源，基于斯坦福大学的 OpenJarvis。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "21ar/open-ui": {
+    "hash": "7712c93bb1869ec5d223d1f8f938bf92691daa6a3574b27f2c980e7e9242e321",
+    "summary": "专为设计师和开发者精心打造的真实 UI 交互、动效模式和设计指南合集。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "whstudio123/ChipCell": {
+    "hash": "3a0936fddc2fbaac3be202dad7105e9ca113b181677827c3e6a21aa3e9ad7446",
+    "summary": "基于 ESP32-S31 的单芯片 LTE 基站。一个微控制器对测试 SIM 卡进行身份验证，并通过 4G 网络向手机提供网页。在屏蔽实验室中对 iPhone 16 和 vivo S17t 进行过测试。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "qybaihe/skyphone": {
+    "hash": "3a9ab4540212da1b55f1daf36c551504feae47f55b09b393fca087605b966882",
+    "summary": "与你的安卓手机对话：一款单二进制 Rust CLI，通过 WebRTC 将你的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "fundotinc/joyride": {
+    "hash": "42c248a6b7cffdad409115fff13d298938e43e86103b951e60544ca4de82b994",
+    "summary": "适用于原生 Android 的 Skydive 前台原型",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "openai/jillclimb": {
+    "hash": "92f597964a590d516753d22d91871cacd6657d1a046b901e633bba6c63eb8f02",
+    "summary": "实验性 JavaScript 引擎，完全使用安全的 Rust 编写，不含外部依赖项。支持带版本控制的状态快照。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "mannietech15/system-design-mastery": {
+    "hash": "36f55e8d14d3c9269d664a451b8086585cc4f31fc58ecf6afaa1addf4501d4b0",
+    "summary": "通过运行系统而非死记硬背图表，在系统设计面试中脱颖而出。35 个概念（从限流器到 Raft 再到容量估算），每个概念约 150 行经过测试的、零依赖的 Python 代码，外加 5 个端到端设计、11 次模拟面试、1 个 4 周的学习计划和 280 张 Anki 闪卡。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "bharinosha/stock-research": {
+    "hash": "e2b1540774138cc1590eb65abae948cb007591371a330d7932540ebbe1b43288",
+    "summary": "股票研究——用于股票分析、期权研究和财务研究的开源 AI 智能体技能。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "khang99kl/orca": {
+    "hash": "30860e051d856e2bd1832ed96ca49cf2b1ad9a768ed335f2bd1840549f7bfb59",
+    "summary": "orca：使用你自己的订阅运行一组机器人——Claude Code、Codex、Grok 和 Agy；agent-IDE 并行会话和终端，移动端机器人组视图。",
+    "at": "2026-12-23T14:16:14.318306+08:00"
   }
 }
