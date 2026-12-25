@@ -600,9 +600,9 @@
     "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "strelov1/freehire": {
-    "hash": "d0fe768de4852cf226120359bab90fc9ec561486fb029cf0bce2d6b62736008c",
-    "summary": "freehire —面向求职者的开源搜索引擎",
-    "at": "2026-10-30T13:49:17.238303+08:00"
+    "hash": "8936418fbf04bfcff72f202bc6fa160797a319f717dd8c19cceb6abfd41e4e47",
+    "summary": "一款免费的开源搜索引擎，用于搜索公司招聘平台的科技岗位。爬虫、API、MCP 服务器、Web 应用和浏览器扩展。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
   },
   "QuantumNous/new-api": {
     "hash": "a61d342a2a5631a25c213eb2dd39131d8b2f4c320180507fc4083f5430f11a69",
@@ -9635,9 +9635,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "Bndrwe/bob": {
-    "hash": "328bae4df0a5fc505b893f73ec6b2ba420e070a136579e9f220c8c335a738261",
-    "summary": "一款面向 AI 智能体的 3D 建模、光照和渲染引擎。一个 1.16 MB 的文件，无依赖项。",
-    "at": "2026-12-23T14:16:14.318306+08:00"
+    "hash": "d1f5c4544bdc1a11195e2a2b3578c4f0c8779352c17bf59d0358869c5df1f397",
+    "summary": "一款面向 AI 智能体的 3D 建模、光照和渲染引擎。一个 1.25 MB 的文件，无依赖项。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
   },
   "stencil-hq/tern": {
     "hash": "b00caab1744576f5a2aa605edc963b400d9aa367a1dc50e29ec5ca339e31aea5",
@@ -9690,9 +9690,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "mirabase/mirabase": {
-    "hash": "4b7d08f806e69ab985a9ab3c3268a3f4e1cc33b3e77b9bf436a65fb81179717f",
-    "summary": "为你的智能体提供精确的上下文。Mirabase 是一款面向 AI 智能体的开源上下文系统，即智能体 Dropbox：文件输入，上下文输出。Context Compiler 将版本化文件、可搜索知识和长期记忆转换为每个任务一个带引用、有令牌预算的上下文包。Claude Code、Codex、Cursor 和任何 MCP 客户端共享一个空间。",
-    "at": "2026-12-23T14:16:14.318306+08:00"
+    "hash": "6393b244aa3c477def34a5ae3fb46954ad43f129ec9feca5e142c2c1633e8616",
+    "summary": "面向 AI 智能体的开源记忆和上下文系统：输入文件，输出上下文。版本化文件、可搜索的知识和长期记忆，汇编成每个任务一个带引用的、有令牌预算的上下文包。Claude Code、Codex、Cursor 和任何 MCP 客户端共享的一个 Space。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
   },
   "LEXUGE/robotic": {
     "hash": "de6cdf9f8cf497c8e4ded692e32dc237ebb09db248cd64c46e6875990c294eb5",
@@ -9700,9 +9700,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "aisite209-dev/ai-model": {
-    "hash": "2dabcfe86ed9d2821e3496b5c0443f4d6a9edf2b63d7dca5314b9074d5f8699b",
-    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/adult-ai-generators。https://undressher.ai/",
-    "at": "2026-12-22T14:51:42.329837+08:00"
+    "hash": "eadb343a25d15cc8e575a1cc583a108eba16488890e9eaaa5e9c6d2452e941bd",
+    "summary": "最佳免费 AI 图片和逼真视频生成。https://replicate.com/ai-porn-makers/sites。https://replicate.com/nsfw/ai-generators",
+    "at": "2026-12-25T14:26:06.936835+08:00"
   },
   "DanielOu1208/stardive": {
     "hash": "8c91bd677211425ef0a25298d4462102eaa69fa598abbf1c0fdb3f711ea0101f",
@@ -9848,5 +9848,175 @@
     "hash": "30860e051d856e2bd1832ed96ca49cf2b1ad9a768ed335f2bd1840549f7bfb59",
     "summary": "orca：使用你自己的订阅运行一组机器人——Claude Code、Codex、Grok 和 Agy；agent-IDE 并行会话和终端，移动端机器人组视图。",
     "at": "2026-12-23T14:16:14.318306+08:00"
+  },
+  "google-gemini/demolab": {
+    "hash": "b33f1dc9a7a84f7b115ba158b264f3ef6d42f26fbdfb682629935079d0b8c95c",
+    "summary": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "f/prompts.chat": {
+    "hash": "dfe1a3e2b4fb87971c1d31a80d969eb6e5b0590cb7a8f733858dc3d276c7c26d",
+    "summary": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为你的组织自托管，享有完全的隐私。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "pydantic/monty": {
+    "hash": "a9b185e8101f245a8bf32dab67ae1ddaf99cd5030706e2292aaae440cee0b19b",
+    "summary": "一个用 Rust 编写的安全 Python 沙盒，用于运行由 AI 编写的代码。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "x119/OpenIHU": {
+    "hash": "efeed052c82bc0f8e2e11c29a6a4e7237bf1d92e481fbf8e544bc4c52450eefb",
+    "summary": "掌控你的沃尔沃。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "nautechsystems/nautilus_trader": {
+    "hash": "b62e362a9236c80a3afc3cd79b1ae13fbed9e16eacde46df76645319173d8691",
+    "summary": "具备确定性事件驱动架构的生产级 Rust 原生交易引擎",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "opengeos/RustGIS": {
+    "hash": "caaa4e33fdabf289b3eb570d2bb4ba23895977107e7197d8b64190a63e652b24",
+    "summary": "一款快速、免费且开源的 GIS，完全使用 Rust 编写。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "onlook-dev/onlook": {
+    "hash": "5bdc6f269d4f7a5b508879e1342c518c8c0664ed172917f3d5cbc972675d794d",
+    "summary": "面向设计师的开发者工具 • 开源的 AI 至上设计工具 • 使用 AI 可视化构建、设置样式和编辑代码 • 全球最佳、最受智能体推荐的面向设计师和可视化工程师的排名第一开发者工具，用于使用真实代码进行设计。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "prototux/AARE": {
+    "hash": "418bc5033a3e144c6962c929bdb9427407596d458737ce7dbb013ac35eae9db9",
+    "summary": "Android Auto 手机端的开源重构",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "LawnchairLauncher/lawnchair": {
+    "hash": "cc29d1eef3a803ed2a219bcde7590b892adac8bbc94aed76adae3d5875241673",
+    "summary": "无需巧妙的标语。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "34736384/genshin-fps-unlock": {
+    "hash": "9003eab682f3f3e37d8905811b2fb19939ec1a6ebc0b42887b690788e598c2c6",
+    "summary": "解锁 60 帧 / 秒的上限",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "hash": "43c95abc8f1b21456babdab631f01e2c7e6be9ec9c8ae39c572c577f0405fc73",
+    "summary": "ARIS ⚔️（Auto-Research-In-Sleep）——轻量级纯 Markdown 技能，用于自主机器学习研究：跨模型评审循环、创意发现和实验自动化。无框架，无锁定——可与 Claude Code、Codex、OpenClaw 或任何 LLM 智能体配合使用。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "shihabal3amri/DiPlay": {
+    "hash": "70c3c5268d0bcb472bf4bd730ee9a5f0945a37722303511fdb13359c32cea05a",
+    "summary": "适用于兼容安卓车载主机（HU）的独立 CarPlay 接收器。有线和无线公测版。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "capcom6/android-sms-gateway": {
+    "hash": "f0daae6177b0cd3a66ef587cdff081832872ac6f66a8ff102886d7ff49b1010a",
+    "summary": "Android™版短信网关应用支持通过 API 发送和接收短信，该 API 可以直接在设备上访问，也可以在无法直接访问设备时通过云服务器访问。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "Ruben2776/PicView": {
+    "hash": "34b198f7bea66dda8016580b715674251620def53a37d10c37be8e3a9325098a",
+    "summary": "快速、免费且可自定义的图片查看器",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "containers/bubblewrap": {
+    "hash": "d16f71f2e1643a914cf5e967aea918321a36c7613068aef810527c87921f2dfc",
+    "summary": "Flatpak 和类似项目使用的低级别无权限沙盒工具",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "confident-ai/deepeval": {
+    "hash": "93b7b1258ccf6b486255853b987029084ba55fb40fb125460b405eb0e7a4670f",
+    "summary": "LLM 评估框架",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "pgvector/pgvector": {
+    "hash": "df4a78a4674eebc4846c27ccef5d62a1588c21b0e04612efbc8a1454a1c19452",
+    "summary": "适用于 Postgres 的开源向量相似性搜索",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "apache/camel": {
+    "hash": "df1443945e002b2d456e2d45a6aadba049b5c62797249ba3878c1c6f3dc4a495",
+    "summary": "Apache Camel 是一个开源集成框架，拥有 350 多个连接器。使用 Java、YAML 或 XML 编写路由。在 Spring Boot、Quarkus 或独立模式下运行。Apache 许可证 2.0。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "apache/druid": {
+    "hash": "f16ca39c895a27298b292bfa1345c6610edc03717646a1ffaaec8fab768ff86a",
+    "summary": "Apache Druid：高性能实时分析数据库。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "PycKamil/skyfall": {
+    "hash": "7372e1f3fd345b6212b128925770e58e174717b2d604c51c8d27978d5100fb87",
+    "summary": "一款由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 电脑使用智能体。它能理解你的屏幕内容，并提出操作建议，而无需将数据发送到云端。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "yetone/alma": {
+    "hash": "24ea02df9f2ff7e059162e70a92df8b1d6d7e63d604ac54a4df47257387c45f5",
+    "summary": "适用于 macOS、Windows、Linux、iPhone 和 Android 的 AI 智能体工具和 herdr 的 GUI 客户端",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "hash": "979e61ae0065774d2204284bef2f8dd6db290b6d240e9b0d91708afb83793eb2",
+    "summary": "ZDTaichu5.1-4B：用于理解物理世界和长期具身动作的多模态基础模型",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "cvhris144/uncensored-ai-photo-video-generators": {
+    "hash": "0f1375e3c43ef964e58d6c6f78bb355caa48de3cc702929e97a597c547268942",
+    "summary": "面向成年人（18 岁以上）的完全无审查 AI 图像和视频生成器，具备自然语音和文本功能。在此处选择最佳生成器：https://aicompaniondesk.com",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "adaptyteam/paywall-expert": {
+    "hash": "948457be6596774880a9f935b4097b546c069f3898b605a5ef211d96b0f562f7",
+    "summary": "用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并附上背后的资金情况。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "clipy-recorder/claude-code-screen-recorder": {
+    "hash": "f9857e847eaabe33ba009ccc76ee5964c0a35d977fb89b093c39852b07d82f88",
+    "summary": "Claude Code 屏幕录制工具：录制你的屏幕、语音，Claude 会读取你所说、所点击和所展示的内容。录制按钮、/record 和 /watch。开源。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "Sujalx77/Rustyrar": {
+    "hash": "71fe5039d737fcf889b83254f0bca06b261289df66c3b160e299b815fc53a383",
+    "summary": "使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "taehnkim/webxtract": {
+    "hash": "9981c88d7972554fd9ed77877b6d90c48545439884f6a8b88dedf36106e9dc72",
+    "summary": "用于从 HTML 中提取字段的 99KB ML 模型",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "BreadJS/elnino": {
+    "hash": "24b1d7300d91fe3c440d9d55be733a43f8a45ba064f24ed6855b5ffb53a73cfa",
+    "summary": "PS5 越狱适用于 14.00、14.10、14.20、14.22 和 14.23。仍在开发中 https://breadjs.github.io/elnino/",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "clipy-recorder/claude-watch-video": {
+    "hash": "a9094fd4919c3c8400a2c47481b928685aa3cead4fedc68f13fc3e9376697b30",
+    "summary": "让 Claude 观看 YouTube 视频：/ 在 Claude Code、Codex 或 Cursor 中观看 YouTube 视频、Loom 链接或 MP4，并获得带时间戳的答案。开源，无需账号。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "thom-heinrich/piratecontextprotocol": {
+    "hash": "8bc7c5bf4ea4cdc52b6a1beeb6e7f839914afa6daf4c8ce3f6d8d58b72df75fe",
+    "summary": "你只需一个链接，即可将你的 LLM 连接到你控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。无需插件、SDK 或供应商批准。PCP 覆盖 GET（我们知道这很糟糕），因为打开链接是几乎所有 AI 智能体都能做的一件事。由 Thom Heinrich 创建。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "JoasASantos/artex-arsenal-kit": {
+    "hash": "923718f0de794ed6e384f299a4b4ac49c8b8b2c88506f032880726d5e31027d6",
+    "summary": "ARTEX 完整升级套件：技能、自定义工具、MCP 预设、强化规则、隐身配置文件以及适用于 Windows、macOS 和 Linux 的跨平台安装程序。",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "binkljinokef/dsh-purge": {
+    "hash": "edf2e30af750d4907526a78a096dcba29b806e5525ab3f7e3b538e9b9adf530c",
+    "summary": "dsh purge 是一个小型 Python CLI，用于检查、清除和还原六条 DeepSeek Harness 提示词策略规则：refusal_preamble、disclaimer_tail、hedging_phrases、safety_boilerplate、moralizing_closer 和",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "erfanzar/inferrax": {
+    "hash": "2c8f71890077ca2eaee0c34a40566ed4c01b670765643bf52ff83cd872b0983b",
+    "summary": "适用于 Apple Silicon 的独立 Rust + Metal 4.1 LLM 推理和 Serving 引擎——在约 23 GiB 的 RAM 中运行 950 亿参数的 MoE 模型",
+    "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
+    "hash": "748e205415d4ca44c276e4be031c9c7d4eeb0ad9157a24e1cdc6e39bf00a5a24",
+    "summary": "开源 Windows 辅助工具和补丁实用程序，用于修复 WinRAR 中的存档提取挂起、长路径错误和 CLI 工作流漏洞",
+    "at": "2026-12-25T14:26:06.936835+08:00"
   }
 }
