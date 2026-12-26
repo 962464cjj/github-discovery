@@ -1935,9 +1935,9 @@
     "at": "2026-11-01T14:25:35.010873+08:00"
   },
   "0x0funky/agent-sprite-forge": {
-    "hash": "6cbb37f1bbb5322a389a706a6b623ff1aa2d1c26ea855dfd0b2457e6cf3e76a5",
-    "summary": "用于从提示生成2D精灵表和地图、透明PNG帧和动画GIF的代理技能。",
-    "at": "2026-11-01T14:25:35.010873+08:00"
+    "hash": "84f7476c5e56ef3ace5eeaa8471612d52718b8062fd9ec136487768aacdc958f",
+    "summary": "Agent 的技能可以将请求转化为 2D 游戏画面：角色、动作、地图，现在还可以转化为你可以在浏览器中游玩的完整游戏。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
   },
   "microsoft/BitNet": {
     "hash": "4acc41713d152c06028512e25d721a3f22c3e6c641bc352ae79e1cdc8fac2231",
@@ -8810,9 +8810,9 @@
     "at": "2026-12-10T22:36:55.847989+08:00"
   },
   "NVlabs/nanolize": {
-    "hash": "8c7b6519a0c6ff1da3e0bfb64501a16f7d347ca217a96f3f6d79b9135b863995",
-    "summary": "将任何代码库纳米化为纳米代码库。代码减半，同时保留所有（选定）行为。Discord：https://discord.com/invite/dfVuTAB4GD",
-    "at": "2026-12-10T22:36:55.847989+08:00"
+    "hash": "94ba7fc1b73e3658fcb9e6351e9ef923a1d1f35e13ed35828bb4e0b73a6020f1",
+    "summary": "开始使用 nano。坚持使用 nano。Nano 代码转视频。https://discord.com/invite/dfVuTAB4GD",
+    "at": "2026-12-26T14:13:06.305429+08:00"
   },
   "skuza-oss/vodka": {
     "hash": "33029b40f701644f537025e12446c936766915d595dde4e814ddda42fc5c343b",
@@ -9635,9 +9635,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "Bndrwe/bob": {
-    "hash": "d1f5c4544bdc1a11195e2a2b3578c4f0c8779352c17bf59d0358869c5df1f397",
-    "summary": "一款面向 AI 智能体的 3D 建模、光照和渲染引擎。一个 1.25 MB 的文件，无依赖项。",
-    "at": "2026-12-25T14:26:06.936835+08:00"
+    "hash": "5e1763ff3d2ce0612ab1c000a161fad01e9573515ca2d8434d5befee1c71a6d2",
+    "summary": "一款面向 AI 智能体的 3D 建模、光照和渲染引擎。一个小型文件，无依赖项。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
   },
   "stencil-hq/tern": {
     "hash": "b00caab1744576f5a2aa605edc963b400d9aa367a1dc50e29ec5ca339e31aea5",
@@ -9700,9 +9700,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "aisite209-dev/ai-model": {
-    "hash": "eadb343a25d15cc8e575a1cc583a108eba16488890e9eaaa5e9c6d2452e941bd",
-    "summary": "最佳免费 AI 图片和逼真视频生成。https://replicate.com/ai-porn-makers/sites。https://replicate.com/nsfw/ai-generators",
-    "at": "2026-12-25T14:26:06.936835+08:00"
+    "hash": "6bfe0539fa45757f04ab296f1fbd46f6b34f270ba79a0c31d2d98c5c6b34e98f",
+    "summary": "最佳免费 AI 图片和逼真视频生成。https://huggingface.co/ai-undresser。https://huggingface.co/porn-ai-sites。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
   },
   "DanielOu1208/stardive": {
     "hash": "8c91bd677211425ef0a25298d4462102eaa69fa598abbf1c0fdb3f711ea0101f",
@@ -9985,9 +9985,9 @@
     "at": "2026-12-25T14:26:06.936835+08:00"
   },
   "BreadJS/elnino": {
-    "hash": "24b1d7300d91fe3c440d9d55be733a43f8a45ba064f24ed6855b5ffb53a73cfa",
-    "summary": "PS5 越狱适用于 14.00、14.10、14.20、14.22 和 14.23。仍在开发中 https://breadjs.github.io/elnino/",
-    "at": "2026-12-25T14:26:06.936835+08:00"
+    "hash": "3408a89c1d65a3f511473b3d4b90a025059f8d4742d4cb02b1b5277320a3f071",
+    "summary": "适用于 14.00、14.10、14.20、14.22、14.23、14.40 和 14.42 的 PS5 越狱。https://breadjs.github.io/elnino/",
+    "at": "2026-12-26T14:13:06.305429+08:00"
   },
   "clipy-recorder/claude-watch-video": {
     "hash": "a9094fd4919c3c8400a2c47481b928685aa3cead4fedc68f13fc3e9376697b30",
@@ -10018,5 +10018,210 @@
     "hash": "748e205415d4ca44c276e4be031c9c7d4eeb0ad9157a24e1cdc6e39bf00a5a24",
     "summary": "开源 Windows 辅助工具和补丁实用程序，用于修复 WinRAR 中的存档提取挂起、长路径错误和 CLI 工作流漏洞",
     "at": "2026-12-25T14:26:06.936835+08:00"
+  },
+  "mlflow/mlflow": {
+    "hash": "d2baddda7e69879c8e15dc56773b14abc52bf1c8cc4aa2a35ba3558a7dd41812",
+    "summary": "面向智能体、LLM 和机器学习模型的开源 AI 工程平台。MLflow 使各种规模的团队都能够调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理对模型和数据的访问。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "armanlife/arman-vpn-client": {
+    "hash": "8e83ac4525335574e159b4c20d4fa6bccc60ce8c496aece4503d380b60f9a13e",
+    "summary": "适用于 Android、Windows、macOS 和 Linux 的非官方 Firefox VPN 客户端。可与你的 Mozilla 账户配合使用。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "cheaper-inference/OmniRoute": {
+    "hash": "d2712bb5a25b5444747601eefd782159ee517fe55078832cf679b2b8637f4469",
+    "summary": "每月约 118 亿个免费代币。541 家提供商，其中 78 家提供免费访问。311 个免费模型。一个与 OpenAI 兼容的端点。智能路由、配额感知备用方案、缓存、令牌压缩、加密密钥。免费且开源（MIT）。可与 Claude Code、Codex、Cursor、Cline 和 Copilot 配合使用。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "mzzvxm/LARecomp": {
+    "hash": "4320014bc5c753fc6fe3777dd60b94f5fa16519db92a5e4ac321fa227f06733a",
+    "summary": "基于 ReXGlue SDK 的 Windows、MacOS 和 Linux (x86-64) 静态重编译项目。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "zalify/offdesk": {
+    "hash": "d003fa120e1ccb23b05e038c2c731d94dcb73a18d558725fd4b1a773f17b5ed9",
+    "summary": "在你自己的计算机上运行一个由 AI 智能体组成的团队。自托管，配备 Claude Code、Codex 和 Antigravity。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "TanStack/table": {
+    "hash": "7a2bd63c18c4dc4a142e24db4b41bd9a37171f4827eea55ef2c23ba5e76cbdce",
+    "summary": "🤖 用于为 TS/JS 构建强大表格和数据网格的无头 UI - React-Table、Vue-Table、Solid-Table、Svelte-Table",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "official-stockfish/Stockfish": {
+    "hash": "e51e63c08bb1cfb1048b9242a9491e9ebb3d953dfb044deee96acb8ad05d2041",
+    "summary": "一款免费且强大的 UCI 国际象棋引擎",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "rmyndharis/OpenWA": {
+    "hash": "a2a7033880bac2fcc2cae678d6b4bb32158a823faf45531e2307546ae02358fb",
+    "summary": "免费、开源、自托管的 WhatsApp API 网关",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "conorbronsdon/avoid-ai-writing": {
+    "hash": "fe450417ad7e9bea99d355e0fed8da9139df4d345c4f9569ee0b61bd12ff965f",
+    "summary": "用于审核和重写内容以去除 AI 写作模式的技能。可与你喜爱的智能体一起使用，包括 Claude Code、OpenClaw、Codex 和 Hermes。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "deniscerri/ytdlnis": {
+    "hash": "99bc3eb77fa900ab57415390a905fc0ca1b5625bcce92a435d8c4ca8d0bf498e",
+    "summary": "使用 yt-dlp 的全功能音频 / 视频下载器，适用于 Android",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "nv-tlabs/kimodo": {
+    "hash": "bd704064b6345ab339b96b92e388fc3c6a81adf039f097f1c52939f34a83e6f3",
+    "summary": "正式推出 Kimodo，这是一种用于生成高质量人类（类人）动作的运动学动作扩散模型。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "ahXN00/OwnTV": {
+    "hash": "9e26e44967f4ecfd6e188355ed1250a5787e605e6b7787463a03481ce4dd877e",
+    "summary": "原生 Android TV IPTV 播放器——Kotlin、Compose for TV、ExoPlayer + mpv。Xtream、M3U 和 Stalker 门户、EPG、回看电视、个人资料和下载。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "gohugoio/hugo": {
+    "hash": "e5de4d6aad8af226e392f0cc68666fb3e707fa0e41b89593bac5f7d77b56f5a1",
+    "summary": "全球最快的网站构建框架。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "PX4/PX4-Autopilot": {
+    "hash": "38848ded2eb81d827b9604638178130d882d9201ffc89371f363d90983d33079",
+    "summary": "PX4 自动驾驶仪软件",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "iNavFlight/inav": {
+    "hash": "dcd40354009f3d2a44bdc2e8bc166a46ea2a690af4d8b20a81b502f6c0a6a2c6",
+    "summary": "INAV：支持导航的飞行控制软件",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "uutils/coreutils": {
+    "hash": "284d07101e5a307b10eaeffa566b7cb2f8c14121d7909bd6f2708a1b415e27ab",
+    "summary": "GNU coreutils 的跨平台 Rust 重写版",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "storytold/craft-libs": {
+    "hash": "3a860741901d8631acf09ab0c1ef672def9d2e775dd5969cfafbb2181de630d9",
+    "summary": "用于 Craft 应用的 Rust 库",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "scipy/scipy": {
+    "hash": "c45c8d3049dc196858b7bf85e0c7b4810db5d3c7344f2c6cdc3c0b99a06b6aca",
+    "summary": "SciPy 库主存储库",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "Fate-Grand-Automata/FGA": {
+    "hash": "b2b51159f0c0272cd604b1cd63c4e684abaa4e7d7759bc9a40318b88761a290f",
+    "summary": "适用于 F/GO Android 的自动战斗应用",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "evanw/esbuild": {
+    "hash": "c73a60f98688279369c910491273c429d10219301944cfa393c88fb185b1ea0b",
+    "summary": "一款超快的 Web 打包工具",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "betaflight/betaflight": {
+    "hash": "01312cd9c674c57b66aa588c5beba4cfacd672b014cae6f090dfc95ce64ef986",
+    "summary": "开源飞行控制器固件",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "timschneeb/GalaxyBudsClient": {
+    "hash": "665cca846adbd098f488e377d5e5c40e40b4ce955e9c1d6197c8906c85ce00ee",
+    "summary": "适用于 Windows、macOS、Linux 和 Android 的非官方 Galaxy Buds 管理器",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "apache/gravitino": {
+    "hash": "59bb89b0c60fc4f0e35daa4e922b969668cef92621360da4f3251d22d0589621",
+    "summary": "全球功能最强大的开放数据目录，用于构建高性能、地理分布式和联合元数据湖。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "adamhathcock/sharpcompress": {
+    "hash": "cd2d137def0d8b239aa0d1618ba0ddf06c635097e8a0a3471f49bdac02cc21c3",
+    "summary": "SharpCompress 是一个完全托管的 C# 库，可处理多种压缩类型和格式。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "realm/SwiftLint": {
+    "hash": "cd1ab5d167990d8136ad5b61e86ea65f14d24ea35e043e490de173077b59045e",
+    "summary": "用于强制执行 Swift 风格和规范的工具。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "c-ares/c-ares": {
+    "hash": "c3fabb5518839ac04c9ebd2f44c7b72e3b64b8bef877f6c4e724a34e77fcecbe",
+    "summary": "用于异步 DNS 请求的 C 库",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "home-assistant/iOS": {
+    "hash": "1cee8a12d232597205a59876fff66757adbac998ea3a729f24247d2698bf63dc",
+    "summary": "📱适用于 Apple 平台的 Home Assistant",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "fursonek/smooth": {
+    "hash": "58516e4dcab6653c8c6d57f66a05af4faf2c3e6b482550ebe07a81ed9a4ab6ef",
+    "summary": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "Symbolia-Assurance/hybrid-cls-v2": {
+    "hash": "735457929f148b3355da3844517aa952acf098355cd6c05b08726e2e50217502",
+    "summary": "高效的 KV 缓存和快速权重预填充，适用于编码和语言",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "pingdotgg/t3os": {
+    "hash": "c4613d07be0b90ed2606d3f29fcc13079c5b0e2fd051c3af8fc5652a63505066",
+    "summary": "适用于你的客服代表的操作系统。相当粗糙。早期内测版。请谨慎使用。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "anomalyco/bloodshot": {
+    "hash": "e1d0cd4522141a202ce5adf920f74b84a0b4f11793cdd7337ec02c74503b15a3",
+    "summary": "一部用鲜血写成的代码优先电影工作室",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "cihataykas/talktofit-3d-exercises": {
+    "hash": "1cf0fcfedef5872ed35ad3821d6a42575d2506b02ad42ea086b55640a3d41bba",
+    "summary": "680 个 3D 练习，涉及男性和女性身体，提供网页版、iPhone 版和 Android 版播放器。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "Reukix/Reloc2": {
+    "hash": "68d0ad21a81073fad5414967e5262d3e661b7ac5129b4e22798971fa6d836f2a",
+    "summary": "Reloc（SSL 绕过）：CVE-2026-114015 + Apple 网络位置重写代理",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "context-dot-dev/blood-browser": {
+    "hash": "a86df108309798c52e06b0ddc68b463f595cff7f14e3ad4c4e4498906fed3950",
+    "summary": "一款从零开始用 Blood 编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 都在一个文件中",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "bharinosha/t3code": {
+    "hash": "55cda4b3c71162a436286a7bbd64f2ca7925194a0a828973a77f89a1e9b0a051",
+    "summary": "t3code：通过手机或任何电脑控制 Claude Code/Codex——云终端 + 扫描配对，30 秒内接管正在运行的会话。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "movekit-dev/exercise-database": {
+    "hash": "606094814463e35bd0c327212589452ae703dd3753b1152713c68a1bdf1c768d",
+    "summary": "面向健身应用的开放式锻炼数据库：一个包含锻炼动作、肌肉、器械、健身房别名和 3D MP4 预览的 JSON 和 CSV 数据集。零密钥 ExerciseDB 替代方案，由 MoveKit 的商业 H.264 锻炼动画和 API 提供支持。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "dreamshiftdev/dreamshift": {
+    "hash": "7b71a64e57a000e0d45791a56da4841f1a6a1f08da1058fc52da0a75566c3dc9",
+    "summary": "使用你的工具、登录信息和连接器的后台 AI 智能体。它们会一直工作到完成任务，只为你提供你需要的信息。自托管，任何模型，Web、桌面和手机应用。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "anasa44/fade-in": {
+    "hash": "3edb35661043c5c80654bd6b7b4a3f2fd100401c5471679edce4500baa373a6b",
+    "summary": "Fade In 是一款适用于 Windows 的无干扰写作应用。包括全屏模式、实时字数统计和会话统计，以及导出为纯文本。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "apayne31/isotropix-clarisse": {
+    "hash": "ba02ff49d5ae24d1fcde7578b5c4525751e84836fb1f6f93f7e7fcefffa576ce",
+    "summary": "Isotropix Clarisse 是一款外观开发和光照工具，供 VFX 艺术家用于组装复杂的 3D 场景，并从 Windows 工作站进行渲染。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "fluxsnow17/igv": {
+    "hash": "dfdde606faf71fccaa5beec742468a4add9660395d6b72aa736ba35957999992",
+    "summary": "Igv 是一款帮助你在 Windows 上查看和编辑图像的工具。包括批量转换、元数据编辑和内置的截图工具。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "Eugenehenderson751/radare2": {
+    "hash": "7b56ee1b5445bd2d2f6a28ce53db56ca5b278d2da37a2e0c624fc81e1579f73e",
+    "summary": "对于逆向工程师和恶意软件分析师而言，Radare2 是一个开源框架，可跨多种架构对二进制文件进行反汇编、调试和修补。",
+    "at": "2026-12-26T14:13:06.305429+08:00"
   }
 }
