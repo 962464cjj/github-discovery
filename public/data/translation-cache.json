@@ -3710,9 +3710,9 @@
     "at": "2026-11-03T14:59:32.314123+08:00"
   },
   "heygen-com/hyperframes": {
-    "hash": "1a698a9f146cc71a1a18700eedcc469d0e9483290c0092ebb637090217e83e1d",
-    "summary": "开源 AI 视频编辑器：编辑您自己的视频片段，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "bcc8a8fc0c2f70d696eabaa3c717254c1a5c384380aed4e5dd3b8aab5b83f24f",
+    "summary": "开源 AI 视频编辑器：使用 Claude Code、Codex 或 HyperFrames Studio 应用编辑你的素材，创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
   },
   "Graphify-Labs/graphify": {
     "hash": "c7ccf748895b558bba7d60192f39d5c96461fcdfb6674e3709eabe3264d47d40",
@@ -7725,9 +7725,9 @@
     "at": "2026-11-20T15:29:56.243932+08:00"
   },
   "FrizzleM/SideInstaller": {
-    "hash": "ae396a7cfd482a2edaa233d150bda8762e79a4e5adef9e1bba2248c2c8c1d319",
-    "summary": "一款在iOS 27上安装Sidestore的应用程序，完全在设备上运行",
-    "at": "2026-11-20T15:29:56.243932+08:00"
+    "hash": "91590653acc4c7d0e317ffe55180ef535cd621874890d00f2380fed49a4907c6",
+    "summary": "一款类似于 iLoader 的应用，但完全在 iOS 设备上运行 27",
+    "at": "2026-12-28T14:56:47.313818+08:00"
   },
   "SeleniumHQ/selenium": {
     "hash": "15bb7d100d9da5f1dc4cb2e732d468763601752996bc204b868bb1001478ab45",
@@ -10223,5 +10223,180 @@
     "hash": "7b56ee1b5445bd2d2f6a28ce53db56ca5b278d2da37a2e0c624fc81e1579f73e",
     "summary": "对于逆向工程师和恶意软件分析师而言，Radare2 是一个开源框架，可跨多种架构对二进制文件进行反汇编、调试和修补。",
     "at": "2026-12-26T14:13:06.305429+08:00"
+  },
+  "sergebulaev/linkedin-skills": {
+    "hash": "3f91201faa49fe21b109589feb87fee0531c62884666a3c4a42fe1e17aeeaccf",
+    "summary": "适用于 LinkedIn 的 Claude 技能。12 项 Claude Code 和 Codex 技能，可撰写像人写的 LinkedIn 文章、撰写引人注目的评论、分析你的动态并制定发布节奏，所有这些都可以在你的终端上完成。内容工程由 Creative Content Crafts 提供。麻省理工学院。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "opendatalab/MinerU": {
+    "hash": "f4a55246a17d64a6c75c58c0cf5df0df15bb3db0fee7d6f4ced1cf66433f5d72",
+    "summary": "将 PDF 和 Office 文档等复杂文档转换为适合 LLM 的 Markdown/JSON 格式，以用于你的 Agentic 工作流。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "yushui2022/Moltskin-Browser": {
+    "hash": "1382a597a22c75ce58cccdd8e4ed5ad8f0fdf2308a3d90b679802fcfc3e8cdee",
+    "summary": "基于已修补的 Chromium 构建的开源反检测指纹浏览器——为 AI 代理（Claude、GPT/Codex、Antigravity 和 MCP）提供隔离的配置文件、代理和本地运行时。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "agegr/pi-web": {
+    "hash": "84b590cbbd4f30bfbd881b2a8b0830a45cee055b8651694c44adc67270ec3ff2",
+    "summary": "Pi 编程智能体的 Web UI",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "lusor-ai/lusor": {
+    "hash": "98b1b71ec14bad3887a3eba75ad6d1a76bbd487e26187566ef8ea95fe4cc7393",
+    "summary": "让客服代表使用移动设备。在云端大规模部署真实的 iPhone 和安卓设备。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "NVIDIA/warp": {
+    "hash": "58fc54ca23a7d4f2780b55ed7d55d9eee6bccdbd5b30cc07219eb86591e5a63b",
+    "summary": "一个用于 GPU 加速模拟、机器人技术和机器学习的 Python 框架。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "huggingface/funes": {
+    "hash": "da8a494feef5449b6b5f5821f8f879a51a3c49a9e5b6bbf6edabf9e10fdb917d",
+    "summary": "对你过去的客服代表会话进行持久、可搜索的记录。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "yuan278501381/Tools3000": {
+    "hash": "92776ad0d9880ae520054a63cfeb1e04a7a0d0584d462fcdd20a4de04de554d8",
+    "summary": "纯原生 C++20/Rust 一体化 Windows 套件（GPUI/Slint，0 Electron/WebView2）：即时 NTFS 和全文搜索（+ MCP）、剪贴板、50 种语言的离线 OCR 和翻译、截图 / 置顶 /Studio、QuickLook、待办事项、工作流 /Lua、SnapZones 和 <2 MB 的查看器。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "microsoft/graphrag": {
+    "hash": "59cbc263a6089cf8a2db4fa3a89b3915971daa92016be873f3e0936612d69ef1",
+    "summary": "基于图的模块化检索增强生成（RAG）系统",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "microsoft/agent-lightning": {
+    "hash": "8e7981eeaaa52d2d4fe0abd69a7d0496043f6b864080c4bd8d76a90c9f705642",
+    "summary": "点亮 AI 智能体的终极训练工具。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "DerpcatMusic/KONTRA": {
+    "hash": "e29ed1ad1d0b5a150360a87130699bf3d7e3fa0f773fef90934f69d5c0e4bd7a",
+    "summary": "免费的开源采样器，可播放 Kontakt 和 UVI/Falcon 音色库。适用于 Windows、macOS 和 Linux 的 CLAP、VST3、AU 和独立版本。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "ItsJokerZz/nexHEN": {
+    "hash": "a407865dc8de4db0ddf971b14aa553c91fcb1731f3983c8dc2a011aa3ebbbfa1",
+    "summary": "一款适用于 PS4 和 PS5 的自制软件启用工具，得益于开源项目，其各种功能均从头开始构建。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "jaisurya-dev-art/rigby2d": {
+    "hash": "525717821f88a87b1aa82d32b717a20673ef6718e8284586328a6d44386cfa40",
+    "summary": "适用于游戏和电影的开源 2D 骨骼动画编辑器。AutoRig 分层 PSD，使用网格、IK 和物理引擎制作动画，根据音频进行唇形同步，渲染视频，导出 JSON/.skel。JavaScript、Rust、Godot、Unity 等运行时。内置用于 AI 助手的 MCP 服务器。文档：rigby2d.com/docs",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "junegunn/fzf": {
+    "hash": "a03e8a2918de09747584e4aac64990f693eed1f7422002102a3a63547875f892",
+    "summary": "🌸 命令行模糊查找工具",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "keepvaibin/nebula": {
+    "hash": "97fe5d4639ad458a92fb31aa8fd1d44795953aaa10ddc99a5f77dd93c98ca2e1",
+    "summary": "《超级马里奥银河》的逆向工程 PC 版，旨在在 Windows、Linux、MacOS、Android 和 iOS/iPadOS 上运行。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "rooootdev/lara": {
+    "hash": "48e36bf280f5476eaf01cc98fa943adfc95c7260f1754d96e39d3d2e32713764",
+    "summary": "使用 DarkSword kexploit 的 iOS 工具箱。iOS 17.0 - iOS 18.7.1 和 iOS 26.0.x，不包括 M5 和 A19。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "macedonga/visor": {
+    "hash": "b9bd4eaa1b8ac14b7292cdcfa2d7cdc0ddba9d458899b10511779112f2b1b62f",
+    "summary": "一款适用于 Android、iOS、Windows、macOS 和 Linux 的去元宇宙化 Meta 眼镜客户端。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "kotlalipopus/Expressive-Keyboard": {
+    "hash": "b0d417e80ef3413ab5782a85c7f0fad7c1b261addb8b4585ef0dbb16177e68f3",
+    "summary": "适用于 Android 的 Material 3 Expressive 键盘：滑动输入、主题和 JavaScript 插件",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "languagetool-org/languagetool": {
+    "hash": "e2823d847657193529be5cea10ef682eb63ed46046b3b9f21574b6d24fa29564",
+    "summary": "适用于 25 余种语言的文风和语法检查工具",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "apache/pulsar": {
+    "hash": "6398beb55293b25644ad443b9951d8dc34ad9cc53d719157469d76c92213d3ed",
+    "summary": "Apache Pulsar——分布式发布 - 订阅消息系统",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "OpenRCT2/OpenRCT2": {
+    "hash": "d752f29e76355ee55d729d0a90bfef21b7a395d82ecd613d3bc90d38511a14e3",
+    "summary": "《过山车大亨 2》的开源重制版 🎢",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "arezoumarita2-spec/ai-image-video-generators-no-filter": {
+    "hash": "3c5a1f4e142b6fd90eaecdce39ffbfcb5450a076490b5a9b74f7027e4ccfb9e6",
+    "summary": "按质量、一致性和每项结果的成本比较 AI 图像和视频生成器。访问 https://aicompanionexplorer.com，探索各种工具并阅读完整评价。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "User-fpj/-NSFW-AI-Image-Video-Generator": {
+    "hash": "a340a4646af23f42f1f977df55f457240736325e844772fb0e7bc3ec34994ba1",
+    "summary": "2026 条关于 AI 伴侣、成人聊天以及 AI 图像和 AI 视频生成平台的评价和比较。了解功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "superdesk-one/superdesk": {
+    "hash": "f0a4b3da631a35ce70a09f48b21f795af9192cd764a414e0668cd7fe838bfd6c",
+    "summary": "AI 分析平台 + 用于代币化股票、RWA、IPO 和加密货币的混合终端。适用于 AI 智能体的 MCP 服务器 + Telegram 提醒",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "rysana-os/ftlc": {
+    "hash": "a9f45047e5e31bdc69718c4c2a175bb75811a28b6bd47b91cf9f32363caf5ff7",
+    "summary": "FTLC 是一款 C 和 C++ 编译器",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "ThornMinister31/Lossless-Scaling-Desktop": {
+    "hash": "db5f12f8ce1fdedc120ddd19b338f3926cebdf96ef039d3ced58562e9a0c10cc",
+    "summary": "Lossless Scaling 是一款多功能应用，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在所有平台上以任何分辨率呈现清晰画质。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "everettjf/PocketNT": {
+    "hash": "a170d679dc6bf9faafd6761567ad919ca047161f0c2154a3fcc92789a4c7c4bf",
+    "summary": "在 Android 上运行 Windows 程序，无需虚拟机：ARM64 原生运行，x64 和 32 位 x86 使用 Windows 自带的转换器。用户模式 NT 内核。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "brocketdesign/cat-cursor": {
+    "hash": "11acfbe74b02d131803abb7286ad05a38727bc48ae4612e31e889b25439b3fad",
+    "summary": "你的 Mac 指针被一只动画猫（或狐狸、或兔子）取代。打造你的专属风格。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "canaone-ca/canada-one": {
+    "hash": "3f7ac536c6b4a856289e929d5a1b05540af78f08dd30ea7d36c714ce5e6c9734",
+    "summary": "探索适用于加拿大生活的九款迷你应用，提供有关公共交通、天气和本地服务的英语和俄语指南。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "gwevans/skills": {
+    "hash": "da5749aa1d82b69fd5e41c692dad991174b4a33757adfd180899629d9a79e870",
+    "summary": "适用于编码客服代表的技能",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "madriztra/Madify": {
+    "hash": "67b7456c21f3dceb8189e68218d0333f68052144e51ba37408ae84e755a7be4c",
+    "summary": "适用于 Windows 10 和 11 的轻量级网页浏览器，使用 Rust 编写。约 1 MB，提供 12 款主题、加密 DNS、广告拦截和自动关闭的隐私标签页。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "GreyBuildStone693/kile": {
+    "hash": "da710562c096d75674b3578b7f452eda2e151ddc01fc5d275943728c8ea33ae9",
+    "summary": "Kile 是适用于 Windows 上 KDE 的 LaTeX 编辑器。包括语法高亮显示、集成式 PDF 预览和项目管理。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "Hubcoolstack/bruker-topspin": {
+    "hash": "f5e54b0533f69aa684821b089c8600122be4a8be0b36709d2bfa670600083e57",
+    "summary": "Bruker Topspin；适用于 Windows 台式机的 NMR 采集和处理套件；脉冲程序编辑、一维 / 二维谱分析、自动化和报告。分析化学家和结构生物学实验室。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "Mergestudiodata/orchestral-tools-tableau-solo-strings": {
+    "hash": "49862e2522040593ffc13a0610005629fd5e724f93b5f1355594cef937ddcb98",
+    "summary": "对于影视作曲家来说，Orchestral Tools Tableau Solo Strings 是一个采样库，可为配乐录制捕捉富有表现力的独奏弦乐演奏。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
+  },
+  "craftkernelsouth/hopper-disassembler": {
+    "hash": "12daae85646e43b5fcb791dfbb91ae48305da4e437dcf39b454bade767dad9bf",
+    "summary": "Hopper Disassembler 是一款逆向工程工具，可分析已编译的二进制文件并生成可读的汇编代码，用于调试和安全研究。",
+    "at": "2026-12-28T14:56:47.313818+08:00"
   }
 }
