@@ -2435,9 +2435,9 @@
     "at": "2026-11-02T14:27:04.418172+08:00"
   },
   "physicsdolphin/nv-uefi-unlocker": {
-    "hash": "0588b0d2cb4b4d2af157126d38c67daaad003e8d7a94bc266529f9bd2b27fea6",
-    "summary": "适用于 Windows、Linux、Hackintosh 和所有可从 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+TPC 等）：SEC2 清理器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
-    "at": "2026-12-30T14:49:47.554512+08:00"
+    "hash": "b32606ab735ca465b2a3911b7d332403e2524957b8f4bc0865176613bd63f763",
+    "summary": "适用于 Windows、Linux、Hackintosh 和所有可从 EFI 启动的系统（Rust）的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
   },
   "elvarofficial/teardown": {
     "hash": "d8558189e922f8eb4038a72d5aae238074ecd1c7f1a7484361cef3d992da566f",
@@ -3035,9 +3035,9 @@
     "at": "2026-11-02T15:58:39.387747+08:00"
   },
   "rorygallagher2024/glasshouse": {
-    "hash": "821c03875894dac46551c5a3dd7cde2bdf0e3ed24eccab62999b6583a7477d0a",
-    "summary": "对于植根的LG webOS电视：实时仪表板、隐私控制、脱浮、广告和遥测拦截器、替换主屏幕和自定义屏幕保护程序。在电视上运行。包括用于智能家居控制的可选Home Assistant MQTT网桥。",
-    "at": "2026-11-02T15:58:39.387747+08:00"
+    "hash": "cd2a08cfe38a8ee0323b83d4d4ab79414ef1a1dfa5b980e81d9938cb9a96d9d1",
+    "summary": "掌控你的已 Root LG webOS 电视。一款轻量级、注重隐私的工具包，具备自定义启动器和屏幕保护程序、广告和遥测拦截、遥控器按键重新映射、IPTV、系统监控以及与 Home Assistant 的深度集成。直接在电视上运行。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
   },
   "blixvip/NullMotion": {
     "hash": "301bfa445ec03cebf317857c00f1cf546c1effb4fd6501066bc3ebe26011f0f8",
@@ -4095,9 +4095,9 @@
     "at": "2026-11-05T15:00:42.098507+08:00"
   },
   "superplanehq/superplane": {
-    "hash": "42356b9d1059bd8913927671fa0141dec437dac63bdee25ddb0a13342b501ba2",
-    "summary": "一次性工程的开源工厂",
-    "at": "2026-11-05T15:00:42.098507+08:00"
+    "hash": "19197f3e8b06cc2f3979134dd36a245ccc8e17a69c9ef0934e77c5e21302d0be",
+    "summary": "用于构建软件工厂的开源工作流引擎。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
   },
   "pocket-id/pocket-id": {
     "hash": "d1c2a00075f208d6eb7410b7eeef611611ce66b5f713454fca56bdc8d29077da",
@@ -9700,9 +9700,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "aisite209-dev/ai-model": {
-    "hash": "6bfe0539fa45757f04ab296f1fbd46f6b34f270ba79a0c31d2d98c5c6b34e98f",
-    "summary": "最佳免费 AI 图片和逼真视频生成。https://huggingface.co/ai-undresser。https://huggingface.co/porn-ai-sites。",
-    "at": "2026-12-26T14:13:06.305429+08:00"
+    "hash": "39a267859b060c0d69553d2f4f0214013be3d593eb64a0b022130e54d8429c1f",
+    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/nsfw-ai-legal。https://huggingface.co/updated-undress-ai。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
   },
   "DanielOu1208/stardive": {
     "hash": "8c91bd677211425ef0a25298d4462102eaa69fa598abbf1c0fdb3f711ea0101f",
@@ -10195,9 +10195,9 @@
     "at": "2026-12-26T14:13:06.305429+08:00"
   },
   "movekit-dev/exercise-database": {
-    "hash": "606094814463e35bd0c327212589452ae703dd3753b1152713c68a1bdf1c768d",
-    "summary": "面向健身应用的开放式锻炼数据库：一个包含锻炼动作、肌肉、器械、健身房别名和 3D MP4 预览的 JSON 和 CSV 数据集。零密钥 ExerciseDB 替代方案，由 MoveKit 的商业 H.264 锻炼动画和 API 提供支持。",
-    "at": "2026-12-26T14:13:06.305429+08:00"
+    "hash": "4a0e49427ecb25cb419b84d7e86e0d2e68ff8a4c0594d49a1eb43d4ecbbba6ab",
+    "summary": "面向健身应用的开放式锻炼数据库：零密钥的 ExerciseDB 替代方案。免费的健身锻炼 JSON 和 CSV 数据集，包含 3D MP4 预览、肌肉、器械、健身房别名。MoveKit 锻炼动画、视频和 API 的商业库。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
   },
   "dreamshiftdev/dreamshift": {
     "hash": "7b71a64e57a000e0d45791a56da4841f1a6a1f08da1058fc52da0a75566c3dc9",
@@ -10658,5 +10658,135 @@
     "hash": "2a9625ebd557e375df14406a3a279c4c06b078bac2cf2484034fde742533bd2f",
     "summary": "Lightwright；适用于 Windows 桌面的娱乐照明文档；灯具清单、文书工作和数据交换。灯光设计师和舞台工作人员。",
     "at": "2026-12-30T14:49:47.554512+08:00"
+  },
+  "MirrorNetworking/Mirror": {
+    "hash": "ac13dd73b5bb04fde161824a2c0c7fd96288cacaedd637d782295ef2a02b460d",
+    "summary": "#1 开源 Unity 网络库",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "MAZHARMIK/Interview_DS_Algo": {
+    "hash": "19140769be33fb913dea1467ef7012cf438deb2adb238e7c90ce0c86a6c51ddc",
+    "summary": "编程面试备考超级资源库",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "langchain4j/langchain4j": {
+    "hash": "01ed30ebcbf0d243f549c998a8255750a77cc8296aad54464fd29bdb093d1372",
+    "summary": "LangChain4j 是一个惯用型开源 Java 库，用于在 JVM 上构建由 LLM 提供支持的应用。它为主流的 LLM 提供商和向量存储提供了统一的 API，并使工具调用（包括 MCP 支持）、智能体和 RAG 的实现变得简单。它可与 Quarkus 和 Spring Boot 等企业级 Java 框架无缝集成。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "matz/spinel": {
+    "hash": "58791212e3f3a99042772e32ea9d65a0fa6359327b74be7ede55179792b96077",
+    "summary": "Ruby AOT 编译器",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "alextselegidis/easyappointments": {
+    "hash": "2e25ee9e0256ba6f2820c158bf06a428ea1eb58d3c0b1128229e4a105c5c616d",
+    "summary": "📅 Easy!Appointments - 自托管预约日程安排工具",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "PHPMailer/PHPMailer": {
+    "hash": "8b1758da64de48ec651f296565b39df76b0de566c49f745213c08d4b3b92c379",
+    "summary": "适用于 PHP 的经典电子邮件发送库",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "DeadInternetStudios/wet-pixels": {
+    "hash": "e6a67816c1842d659b52c63975151adf0f0f5698acd6ede2ba9613fcf870ed9d",
+    "summary": "像素艺术，问题已解决。采用动态光照。适用于任何游戏引擎的 AI 智能体技能和 Python 工具包，在 Godot 中提供实时 3D 光照和天气。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "Spynovastaple/Lossless-Scaling-Desktop": {
+    "hash": "db5f12f8ce1fdedc120ddd19b338f3926cebdf96ef039d3ced58562e9a0c10cc",
+    "summary": "Lossless Scaling 是一款多功能应用，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "WindySha/WinDroid": {
+    "hash": "e22c27c4303ed5a5b683beb63d3093023a95dfdd168b69766653aef49cddf1bd",
+    "summary": "在 Android 上原生运行未修改的 Windows 10 Mobile (ARM64)，就在一个普通的应用中。无需 Root，无需虚拟机。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "kklemon/gpucc": {
+    "hash": "9be307adcf1c285458c07a7e07af7d9273699796b58985689f8e9c52b3239d81",
+    "summary": "一款基于 GPU 的实验性 C 编译器",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "colombo-77/Trapman": {
+    "hash": "7a13f2d6e73c1deb3b140f679ef0b3db1f5a7b1ce56f91774c15801279ce8024",
+    "summary": "针对 AI 攻击智能体的无限蜜罐迷宫",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "anomalyco/switchblade": {
+    "hash": "a957d112a2ed16d19cd59893bf345b4a22ab29c6d4ba6ee0ca82871806ead96a",
+    "summary": "一款原生键盘启动器，适用于 macOS、Windows 和 Linux，使用 Blood 编写。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "AffPapa/Kaban": {
+    "hash": "4704cc5b2ca686a0a004d3600dd014d3c8a069c7a0428879760fca73928c204a",
+    "summary": "Kaban：浏览器与工作空间——基于 WebKit 的 Mac 浏览器，每个窗口都是一个独立的配置文件，拥有自己的 Cookie、代理和密码。包含文档、电子表格、笔记和邮件。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "Angelydapeely56/Mystify": {
+    "hash": "9bfc574694b1bdc41127d7ddd630cc5446aafd6cfb6b48de46c887d0fb1c5f7d",
+    "summary": "Mystify 是一款基于 Rust 构建的独立 Spotify Windows 版桌面客户端。自定义侧边栏、创建主题、跟随同步歌词，并使用撤消功能管理你的播放队列。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "owlsandopen1989/native-instruments-passive-eq": {
+    "hash": "ebfb1d476769787504d394d7fbb51b01ea5b5fc16f3b0850db7efb1c9d6c11f3",
+    "summary": "Native Instruments Passive EQ 是一款以老式电子管硬件为原型的无源均衡器插件。在 Windows 上提供四段均衡器部分、双声道操作和灵活的频率选择。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "owens-denise/audio-imperia-nucleus": {
+    "hash": "0af1458d5a084ca7b7bb15273e8d1ebdc399860aa3d6443ada9630e44cc58dc0",
+    "summary": "Audio Imperia Nucleus 将该公司的管弦乐采样库打包提供给电影和游戏作曲家，内置琶音器和合奏音色分层功能，安装在 Windows 上。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "firehillsnow/strongdm": {
+    "hash": "aede8cbd217a07b00f06266d07b110149a84819a0d394e8ad4c6af5dc7092198",
+    "summary": "StrongDM 是一个访问管理平台，让团队能够通过中央代理连接到数据库和服务器，而无需共享凭据。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "svetlanak3/orchestral-tools-junkie-xl-brass": {
+    "hash": "408d92fb3a59121924dbd25c0d90c094efa9056255fba720fa948ca6d163ee16",
+    "summary": "Orchestral Tools Junkie XL Brass 是一个面向作曲家的虚拟铜管乐器库，提供为电影和游戏配乐录制的电影级铜管乐器声部。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "rainlogicapi/videocopilot-orb": {
+    "hash": "704b099e55f00ad8187b52a74b66c9d2b261e252b4193ebd7eeab751b8ebd8d6",
+    "summary": "Videocopilot Orb 是一款适用于 After Effects 的粒子和 3D 场景工具，可直接在合成中构建动画动态图形元素。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "lakerockleaf83/waves-api-550": {
+    "hash": "fdbf42838f94f5d14437557a866ff6f84e50acbff4929c5ea609748b789de4fb",
+    "summary": "Waves API 550 是一款 500 系列风格的均衡器插件，以经典的 API 550 调音台模块为原型。包括三个重叠的均衡频段、可切换的峰值或搁板曲线，以及对 Windows VST3 的支持。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "dedimendoza/nsa-ghidra": {
+    "hash": "8dec07726aed87a90f49f9d77b3b0757d04e320ff586b986b6955851f1b2eb36",
+    "summary": "NSA Ghidra 是美国国家安全局 (NSA) 推出的适用于 Windows 的逆向工程套件，可反汇编二进制文件并反编译机器代码，并为分析团队提供协作项目服务器和版本跟踪功能。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "t3amch/ptc-windchill-13": {
+    "hash": "32f22a60136a269e56594142385cba6cdd4061fe3dc74efd74378673610d334e",
+    "summary": "Ptc Windchill 13 是一款产品生命周期管理软件，可让工程团队管理 Windows 企业中的 CAD 文档和变更工作流程。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "SethiRachel/obsidian-onyx": {
+    "hash": "2218e1951c10fd6f858ae50ec7c05f0204b03ea902127f9f4406f1834bf3e9a2",
+    "summary": "使用 Windows 应用 Obsidian Onyx 编辑带有链接反向链接、画布面板和本地优先存储的 Markdown 笔记。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "Meenic/firing-order": {
+    "hash": "075b6e524ac83738df480dc510c6e6790a03f3c4e9c1d7b32a11a24e0b698fdd",
+    "summary": "你可以通过终端驾驶的引擎。每个声音都在 C++ 中实时模拟",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "Patho60/tabby-coder": {
+    "hash": "69d433ed3c0e4ff4e4c9b93798e35cf0bd3f3e044084dc43ac8d9822ad214e2b",
+    "summary": "Tabby Coder 是一款 AI 结对编程工具，它可以读取你的代码仓库，并将代码更改直接写入你的编辑器。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "Andrea-ellis1991/llamaindex": {
+    "hash": "debe8c57cb84587eecae607d9b16a6861fafc7125cf733231210f3e5a399e81f",
+    "summary": "LlamaIndex；用于 LLM 应用的数据框架；文档索引、检索管道和查询引擎、智能体工作流。构建 RAG 系统的开发人员。",
+    "at": "2026-12-31T14:49:50.357759+08:00"
   }
 }
