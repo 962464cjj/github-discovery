@@ -2540,9 +2540,9 @@
     "at": "2026-11-02T14:27:04.418172+08:00"
   },
   "onehumanbeing/esp32-iphone-agent": {
-    "hash": "660169ab1a104e469c5f40be36327f8a1ca976cbaf65f52102ee3d7e10b096af",
-    "summary": "让人工智能模型使用带有$ 7 ESP32的真实iPhone ： AirPlay眼睛， USB HID指针，任何与OpenAI兼容的视觉模型。没有Mac ，没有开发者帐户，没有越狱。",
-    "at": "2026-11-02T15:58:39.387747+08:00"
+    "hash": "34af6235f3a113b43c7735480caf92066fab23b3ad1849927bd548389e15745b",
+    "summary": "让 Claude Code、Codex 或任何 AI 智能体控制一台真正的 iPhone 或 Android 手机。无需 Mac，无需越狱；Windows 或 Mac 上的 Manina CLI 无需开发板，或者使用一块 7 美元的 ESP32 开发板（AirPlay 充当眼睛，USB/ 蓝牙 HID 充当手）。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
   },
   "microsoft/TokenEconomizer": {
     "hash": "11f1d11a7e4fa3b0173098bcfeebb08656da3022bafe6a89ba974290d8d2be4b",
@@ -2550,9 +2550,9 @@
     "at": "2026-11-02T15:58:39.387747+08:00"
   },
   "l0ng-ai/openidea": {
-    "hash": "e8079041058eec4ff21063ec16e1e77705fa330ed6b493555d6611b0821f13ae",
-    "summary": "您知道的IDE是在Rust中重建的。IntelliJ IDEA风格的键盘映射、工具窗口和搜索-在快速本机应用程序中的任何地方： 60多种语言的编辑器、代码洞察、调试器、Git、终端、数据库和HTTP客户端。",
-    "at": "2026-11-02T15:58:39.387747+08:00"
+    "hash": "f8016a0f15a9095584e104f28773f3a3f2309a6be218187540d544cf9c15adaf",
+    "summary": "开源 IDE，带有用于并行运行编程智能体的工作区。适用于 60 多种语言的代码智能、调试器、Git、数据库和 HTTP 客户端。使用 Rust 构建，适用于 macOS、Windows 和 Linux。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
   },
   "Leonxlnx/earshot": {
     "hash": "7f26a316a8b8433551d2644b93cf385d8592269b3817f011a65963b18b7693ac",
@@ -5855,9 +5855,9 @@
     "at": "2026-11-12T15:25:57.068836+08:00"
   },
   "soxoj/maigret": {
-    "hash": "9afaf9fe375e4ed603487f57e270e18614c0038bd836a78e31b8ab0813e065af",
-    "summary": "🕵️‍♂️ 从 6000 个网站上按用户名收集某人的档案",
-    "at": "2026-11-12T15:25:57.068836+08:00"
+    "hash": "0277ff910320ffc341f2362f969ddfbb2ed5e3e9087d76da88a2ed995a3eb75c",
+    "summary": "🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案",
+    "at": "2027-01-01T15:15:04.482835+08:00"
   },
   "browser-use/browser-use": {
     "hash": "4a236b710ba47d824909388b0b77366b6e630b65c7f2fa048f0b15eb39bbd9c4",
@@ -8080,9 +8080,9 @@
     "at": "2026-11-23T15:53:36.482679+08:00"
   },
   "thtbee/nectarlink": {
-    "hash": "4cf366ae87942f7c637ce5ec6621846d60430f9f11cc755504919b62e89648fb",
-    "summary": "您的 Android 手机和您的电脑，协同工作。Windows 和 Linux。本地优先，端到端加密，无需账号。",
-    "at": "2026-11-23T15:53:36.482679+08:00"
+    "hash": "0fbb7ec1289985c734225e268cd544e269e66fd3ec165a77538bceaa3befdd1f",
+    "summary": "你的安卓手机和电脑协同工作。Windows、Mac 和 Linux。本地优先，端到端加密，无需账号。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
   },
   "igor-alexandrov/tabletist": {
     "hash": "753206d07f28f8f718962b55cf8b78e88620fd473f5a39426b7dfb60318dc9cf",
@@ -9700,9 +9700,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "aisite209-dev/ai-model": {
-    "hash": "39a267859b060c0d69553d2f4f0214013be3d593eb64a0b022130e54d8429c1f",
-    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/nsfw-ai-legal。https://huggingface.co/updated-undress-ai。",
-    "at": "2026-12-31T14:49:50.357759+08:00"
+    "hash": "488b6c1c5cd89bae7cd6ad2304ae7daeefd36d308dab3b3e3dfdd818c334cb07",
+    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/nsfw-ai-chats。https://huggingface.co/undresser-ai-apps-updated。https://huggingface.co/deepnudes-ai-apps-updated。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
   },
   "DanielOu1208/stardive": {
     "hash": "8c91bd677211425ef0a25298d4462102eaa69fa598abbf1c0fdb3f711ea0101f",
@@ -10620,9 +10620,9 @@
     "at": "2026-12-30T14:49:47.554512+08:00"
   },
   "AliSharjeell/BUADive": {
-    "hash": "a236a0eb12c97370d54d74c48aac4a62e4252e14acfa33e1316971ccf27a7947",
-    "summary": "使用 Rust 构建的超快计算机使用智能体。在它工作时说话。在任务进行中改变主意",
-    "at": "2026-12-30T14:49:47.554512+08:00"
+    "hash": "e87766f89eff5c972426c78d268f1eaf3af10196c81a4e27d4163e59bdf9096e",
+    "summary": "一款使用 Rust 构建的超快计算机使用智能体。在它工作时说话。在任务进行中改变主意",
+    "at": "2027-01-01T15:15:04.482835+08:00"
   },
   "EddizEge/nobody": {
     "hash": "b952377639d0f9ab17c76c1ce1910b707c10eeacee3726f23a9745477d2b8523",
@@ -10788,5 +10788,165 @@
     "hash": "debe8c57cb84587eecae607d9b16a6861fafc7125cf733231210f3e5a399e81f",
     "summary": "LlamaIndex；用于 LLM 应用的数据框架；文档索引、检索管道和查询引擎、智能体工作流。构建 RAG 系统的开发人员。",
     "at": "2026-12-31T14:49:50.357759+08:00"
+  },
+  "hatchet-dev/hatchet": {
+    "hash": "5c215bdc969dd780a09ecb5010c5c76dc055cd2d1973ff595ee727d6dac4df68",
+    "summary": "🪓 用于后台任务、AI 智能体和持久工作流的编排引擎",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "hash": "361acd3953ce2d978903339a941a7694f31fa4810cd47d7b88a26ca0a86aaf33",
+    "summary": "在思考和行动的同时，看、听和说。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "huggingface/speech-to-speech": {
+    "hash": "860c678a52c4124a5e926035c6405a644c533e5d9bef7f625820a6e997288bd0",
+    "summary": "使用开源模型构建语音智能体",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "opencv/opencv": {
+    "hash": "59b13a44785f507d3169d4c832cb38fc298be18498e16b3dc8d1a79f254e8703",
+    "summary": "开源计算机视觉库",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "withastro/astro": {
+    "hash": "6477750c22e8e12886545bbaef3ff9db937d4d4726fe0ce96fd70c5b4fdfdd15",
+    "summary": "面向内容驱动型网站的 Web 框架。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "wxxsfxyzm/InstallerX-Revived": {
+    "hash": "3a7c55d4296d11dd033a8dad8a13e48f43ec42177ea25b4215e9a358816accae",
+    "summary": "更具表现力的 InstallerX！",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "MakazhanAlpamys/Soup": {
+    "hash": "1cef861bc9a41a9b830587201b6596a0b6974c8fd9538ec5ed571b611ea6c049",
+    "summary": "从一个 YAML 文件微调 LLM。层流式训练可在 4 GB 笔记本电脑 GPU 上训练 80 亿参数的模型。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "wingedpanther/cleanmytv": {
+    "hash": "55ba4805edcfe338d564f530f5df24208fcd882d894aba95aba45f3a3bb031d3",
+    "summary": "从 Android TV 和 Google TV 中移除广告和臃肿的软件。免费的 Mac、Windows 和 Linux 应用，带有无广告启动器，你可以从电脑或电视上进行设置。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "lemonade-sdk/lemonade": {
+    "hash": "afe9c40f05dba1a2505fdd09b764b2f904bb3345e43cb5af874db004b6594a31",
+    "summary": "Lemonade 通过直接从用户的 GPU 和 NPU 提供优化的 LLM，帮助用户发现和运行本地 AI 应用。加入我们的 Discord：https://discord.gg/5xXzkMu8Zk",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "armory3d/armory": {
+    "hash": "71a72dafd9f36d957b4f4ab233a6e2a426e37aa17fd6d4e31fb2dd700ce075db",
+    "summary": "3D 图形创作工具",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "p0deje/Maccy": {
+    "hash": "1686e45685f25e73fce6d5d5c38bf78ba7d115a8796d4faa44301982ba603631",
+    "summary": "适用于 macOS 的轻量级剪贴板管理器",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "alibaba/MNN": {
+    "hash": "1edd3be55431f5d168a00353bac1abcf1192742f8bcdf6e1854dae771be23ed4",
+    "summary": "MNN：一款经过阿里巴巴实战检验的超快轻量级推理引擎，为高性能的端上大语言模型和边缘 AI 提供支持。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "debezium/debezium": {
+    "hash": "70c0be00a0ee94cfce3f8c520c16fbdc8e73c82179a4f56360c887a9f2075cd2",
+    "summary": "针对各种数据库的变更数据捕获。请在 https://github.com/debezium/dbz/issues 记录问题。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "FreeRTOS/FreeRTOS-Kernel": {
+    "hash": "9851bee8371b91ac1e2e1a572404306822b65b21c8c16f64b4a4482791b35784",
+    "summary": "仅 FreeRTOS 内核文件，子模块化到 https://github.com/FreeRTOS/FreeRTOS 和其他各种代码仓库。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "livewire/livewire": {
+    "hash": "39c38bc0cd51298f397992e92142e06623d5da377776b91025ce9d9e73ca800a",
+    "summary": "一个适用于 Laravel 的全栈框架，让构建动态 UI 变得轻松简单。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "anomalyco/bleed": {
+    "hash": "ec39198064929d2b37e947ca89af5789113406046cae4e95e89710eed8d20453",
+    "summary": "一款浏览器中的设计工具。在一个画布上进行布局、照片编辑、实时着色器和代码操作，适用于人类和智能体。免费，无需账号。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "farrashaykar/not-just-x": {
+    "hash": "b2ce3d0b000a3c5fca581730ccc74b5ea10acd5f2270f270136bd0262b8a68d2",
+    "summary": "适用于每种语言的防错误和人性化技能：英语和印尼语，以及测试版普通话、日语、韩语和法语。检测机器生成的习惯，保留事实和语气。无需前沿模型。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "xraymemory/shrooms.md": {
+    "hash": "b5e0780916f18f713fe2c2864cfa03b07190d5ac72a07696eea01f5f23e6a61f",
+    "summary": "登录、开启、嗨翻天",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "34306/jinsb": {
+    "hash": "70dcdc4febcccf13242fcf2a26f69285d69d5a6079bc38ddc5b160acf98bd1b9",
+    "summary": "用于沙盒和应用的随机注入工具",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "destacalestari56/wan-motion-review": {
+    "hash": "27f5912dfe873e38499f0302b0a30787b7b5e2e60f7105f9f5c413231ad74962",
+    "summary": "最佳免费 AI 图像和逼真视频生成工具：https://pornsamurai.com/",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "martinsyi1/native-instruments-vc-76": {
+    "hash": "03ce8cb08c0ced0133ba56b7375815e12c5f474ca1585d2a12af05cfb8a54a7f",
+    "summary": "Native Instruments Vc 76 将该公司的压缩器仿真技术带到 Windows 平台，对经典的 1176 FET 电路进行了建模，具有快速起音和全按钮比率模式。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "app-sun-97/jalview": {
+    "hash": "0b2def0e62172a3accccd36ba496d3bf65ff923f42d4cb2d4f0cc1231331a0f8",
+    "summary": "Jalview；适用于 Windows 桌面的多序列比对编辑器；MSA 编辑、系统发育树、注释轨道和结构查看。生物信息学研究人员和教育工作者。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "lu-kartik/eventide-h3000-band-delays": {
+    "hash": "80159bce900891b1176fa6b451bf9acde0cb2fb4021c5633c166e41b5d1936a5",
+    "summary": "对于混音和母带处理工程师来说，Eventide H3000 Band Delays 可以将信号分割成八个频段，并对每个频段应用独立的延迟、滤波器和声像。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "Moreiramarilyn/cursor-rules": {
+    "hash": "27a883566b9c0a5c9f9fa85fcd17af4bfcb69a6e59c05cb66761bc14e0664d39",
+    "summary": "对于使用 AI 编程智能体的开发者来说，Cursor Rules 是一个规则文件集合，用于对项目约定和约束进行编码，以实现一致的智能体输出。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "nowakandres/pieces-for-developers": {
+    "hash": "70c46886e7f4f2138176f6c177ae30ae4ce4905c29c93c3674198c8b48bb20f9",
+    "summary": "面向开发人员的 Pieces；Windows 桌面的 AI 生产力助手；设备端代码片段捕获、Copilot 聊天和长期记忆，以及来自你的 IDE 和浏览器的\n工作流上下文。开发人员和工程团队。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "lata-hub-43/eventide-h9-max-plugin-bundle": {
+    "hash": "f78da66577e356c2debf2536ad06c22f6c8a25ad6b5707514d26469d4d45f535",
+    "summary": "Eventide H9 Max 插件包是一款音频效果套件，可在 Windows 和 macOS 上的 VST、AU 和 AAX 宿主中运行 H9 算法集。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "ahmedpatterson2000/eventide-fission": {
+    "hash": "a3091fad9dd24dd08404b7b0388e1e37996917d2b0c674de1706ee67ad2c7228",
+    "summary": "Eventide Fission；适用于 Windows 桌面的音频插件；瞬态分离、包络重塑和立体声场控制。混音和后期制作工程师。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "Arjunweb23/eventide-physion-mk-ii": {
+    "hash": "7267efb7449f4b75fb0467d02dac8c96a8d00a5e38d37cbe8fbda2ea7de680c4",
+    "summary": "Eventide Physion Mk II 是一款双段音频插件，可将声音拆分为瞬态部分和音调部分，以便进行独立处理。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "kevincarter5229/claude-code-hooks": {
+    "hash": "30f9eddf71f0774cd54bdee262e4291aadb0d388bfc6035783f4d354fa1b94d7",
+    "summary": "使用 Claude Code Hooks 拦截 Claude Code 生命周期事件，以便在编辑、工具调用和提示时运行 shell 命令。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "Forgta/guidance-ai": {
+    "hash": "0b1a74f9308cb79aad3bfce492d08e7bd6a61edf403ebf2d472b3bc0793251fe",
+    "summary": "对于撰写内部程序的运营团队来说，Guidance AI 是一款 Windows 应用，可将草稿转化为分步指南，并在流程发生变化时保持指南的最新状态。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "oldfast1998/superagi": {
+    "hash": "e8124947c427f6d537bc1cf6a27654eb0d6b634dbc1ae96c39230c2d34dba09e",
+    "summary": "Superagi 是一个 AI 智能体平台，让团队能够构建和运行自主助手，以实现跨工具的工作流自动化。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "future-agi/trajectdb": {
+    "hash": "2618467a2566a7f31ad467f4128ea859207c780be44a1c1052c8792750f81e03",
+    "summary": "用于 AI 智能体轨迹、语音 / 多模态遥测、2000 个属性的宽跟踪、认知记忆、MCP 和 RLVR/ 评估的 PB 级 Rust 数据库。",
+    "at": "2027-01-01T15:15:04.482835+08:00"
   }
 }
