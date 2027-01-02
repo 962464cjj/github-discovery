@@ -2605,9 +2605,9 @@
     "at": "2026-11-12T15:25:57.068836+08:00"
   },
   "FortoGraphy/prism-download-manager": {
-    "hash": "4eaf99ac705825f7f3d43d58a39ee285808153bc2deda830e985be1094317b1e",
-    "summary": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代品：最多 32 个连接、浏览器集成、视频和 MP3 下载、种子文件、防崩溃断点续传。",
-    "at": "2026-11-24T18:06:32.564036+08:00"
+    "hash": "c2ccf7778095826df40c3fc7ee7f44fcea0b6ddf76e41a736e6c332baf6d64a6",
+    "summary": "适用于 Windows、macOS 和 Linux 的免费开源 IDM 替代方案，现也适用于 Android 和 iPhone（测试版）——最多 32 个连接、浏览器集成、视频和 MP3 下载、种子文件、崩溃安全恢复。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
   },
   "jryang1997/MenuBarMijia": {
     "hash": "53d25504d139bb19ca37a82da7f2a8ae88a5affdad9391c999bee7f69cd0740e",
@@ -4415,9 +4415,9 @@
     "at": "2026-11-06T15:00:22.164862+08:00"
   },
   "s1dashu/quiet-md": {
-    "hash": "7560fcb9589438c5319aa76979bca8af47ef05e9121a0f59cd52092f4c17cd4c",
-    "summary": "适用于macOS和Windows的超快速原生笔记应用。Rust + GPUI ，本地优先，兼容Feishu/Lark DocxXML。",
-    "at": "2026-11-06T15:00:22.164862+08:00"
+    "hash": "094bd9f0be72b260e0abf80f6c32973c112df04db3366e466df7b77957e39cec",
+    "summary": "Quiet——美观、轻量级、高性能的本地笔记，使用 Rust 构建。专为人和智能体协同工作而打造。适用于 macOS、Windows 和 Linux 的原生 Rust + GPUI；你的笔记是你拥有的纯文本文件，并提供可选的自托管同步功能。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
   },
   "UncensoredLabs/uncensored-ai-api": {
     "hash": "4bcd05af4b5ea0f38d31481eebeb7f60882c8ea0c13b19a5e5efde37f55c541d",
@@ -5070,9 +5070,9 @@
     "at": "2026-11-08T14:19:36.523794+08:00"
   },
   "ZingerLittleBee/Heeler": {
-    "hash": "d999cecc8e0f2804db7975e51bf2ffd0e43e17b108adc42e10c0c40bb08c71f3",
-    "summary": "Herdr的原生iPhone和iPad控制台：通过SSH、Herdr TUI或Herdr桌面应用程序（ herdr-core ）在您的机器上观看和驱动编码代理，具有真正的libghostty终端、原生聊天、QR配对和推送通知（当代理需要您时）",
-    "at": "2026-11-08T14:19:36.523794+08:00"
+    "hash": "6609ea3d374120e77ef628f8f80c06853a4a8a99fc9e9e68b9875d4cf7072a4c",
+    "summary": "适用于 Claude Code、Codex 和其他编程智能体的 iPhone 和 iPad 智能体控制台，可在你自己的机器上通过 SSH 使用。可与 Herdr TUI、Herdr 桌面（Herdr Core）、Tmux 和 Rex 配合使用。免费且开源。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
   },
   "google-gemini/gemini-api-cli": {
     "hash": "a00a53e46bbe520ed8405b8a5dca6fb3613f0c710f8c5549d55af066c202e204",
@@ -9700,9 +9700,9 @@
     "at": "2026-12-22T14:51:42.329837+08:00"
   },
   "aisite209-dev/ai-model": {
-    "hash": "488b6c1c5cd89bae7cd6ad2304ae7daeefd36d308dab3b3e3dfdd818c334cb07",
-    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/nsfw-ai-chats。https://huggingface.co/undresser-ai-apps-updated。https://huggingface.co/deepnudes-ai-apps-updated。",
-    "at": "2027-01-01T15:15:04.482835+08:00"
+    "hash": "1eb19b18cb7e10c6691ccd1d757626bb0e45c280753d6d4d1d0d93329541ff29",
+    "summary": "最佳免费 AI 图像和逼真视频生成。https://huggingface.co/nsfw-ai-chats。https://huggingface.co/ai-porn-updated。https://huggingface.co/ai-porn-sites-ranked",
+    "at": "2027-01-02T14:46:11.934939+08:00"
   },
   "DanielOu1208/stardive": {
     "hash": "8c91bd677211425ef0a25298d4462102eaa69fa598abbf1c0fdb3f711ea0101f",
@@ -10948,5 +10948,140 @@
     "hash": "2618467a2566a7f31ad467f4128ea859207c780be44a1c1052c8792750f81e03",
     "summary": "用于 AI 智能体轨迹、语音 / 多模态遥测、2000 个属性的宽跟踪、认知记忆、MCP 和 RLVR/ 评估的 PB 级 Rust 数据库。",
     "at": "2027-01-01T15:15:04.482835+08:00"
+  },
+  "google/osv-scanner": {
+    "hash": "0dc6c5fd662f95dec471210ef0a1bc387f2e6392d0eb04901395e9655fd555b9",
+    "summary": "用 Go 编写的漏洞扫描器，使用 https://osv.dev 提供的数据",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "DavidHDev/react-bits": {
+    "hash": "bc5263803ade7c1050961144c5cb99c582ab8aecddf5d8e212cfe6b96cf76d43",
+    "summary": "这是规模最大的开源库，其中包含动画、交互式和可定制的 React 和 Next.js 组件，用于构建出色的 Web 产品和体验。专为人类和 AI 智能体打造。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "pmndrs/postprocessing": {
+    "hash": "e4d65c38c54b5c6632ab00772dbb2c58c891007a514dcab48f3340406fc8ccd1",
+    "summary": "一个用于 three.js 的后期处理库。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "stanfordnlp/dspy": {
+    "hash": "4acafcbb7d5afda8c70d6112282a239a2f75de7c189972a4f1cded5d3504dbfa",
+    "summary": "DSPy：用于编程（而非提示）语言模型的框架",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond": {
+    "hash": "14863d508aedcdb26364a73a2a5e869a823f6de65780a3b61feef918d603dcea",
+    "summary": "HD-2D 的《无尽地牢》，每次游玩都有一个新的地牢。一款适用于多种系统的应用，支持多人游戏。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "decolua/9router": {
+    "hash": "9a7aad1407abdb027c6d7f0d09152eb54666903504b46d591d998424a7605d76",
+    "summary": "无限免费 AI 编程。通过 40 多家提供商将 Claude Code、Codex、Cursor、Cline、Copilot、Antigravity 连接到免费的 Claude/GPT/Gemini。自动回退，RTK -40% 代币，永不触及上限。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "islandmed/SculptForge": {
+    "hash": "e2e56bca9fd42f9f61479eecca826dab96e726846e9850035795f12ba5b4119b",
+    "summary": "开放式 3D 雕刻工作室。数百万个具有图层和微观细节的多边形、布尔运算、四边形重网格化、布料模拟、姿态摆放、PBR 绘制、UV 和贴图烘焙、高斯点云、Python 脚本和宏，直接导入 Blender 和 Unreal。无需订阅，无需账号。Windows、macOS 和 Linux 版免费。现已上线 Google Play。即将上线 iPad。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "zhayujie/CowAgent": {
+    "hash": "1b5dff7b30b097f3ad564e8cb0d9cc8e948b2e6037e3c4e95981d58e637dacce",
+    "summary": "开源个人 AI 助手与 Agent Harness。规划任务，运行工具和技能，通过记忆和知识自我进化。多智能体、多模型、多渠道。轻量级、可扩展、一行代码即可安装。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "GetStream/Agents": {
+    "hash": "3cbbee171dcdba8328890838956b13beed4ab2436087491c7beab71c2ff94860",
+    "summary": "快速构建文本、语音和视频智能体。基于 Go 的快速智能体后端，提供适用于每种语言的 SDK。针对搜索、知识、技能、电话、沙盒、记忆和持久性提供合理的默认设置。自主可控的 AI。掌控你的 AI。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "awarexone/Agentic-Bug-Hunter": {
+    "hash": "2b0d9ae6b16765fd8c5e67261686ecce9f04ed360b22578f264e083850731919",
+    "summary": "一款由 AI 驱动的漏洞赏金猎取工具包，可订阅或不订阅使用。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "paper-design/shaders": {
+    "hash": "6fe7342544fe34803d51045a529e6b939d6a192ca0e4d05891782c8b1ddc28a0",
+    "summary": "可从 npm 安装或在 Paper 中设计的零依赖性画布着色器",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "clockworklabs/BitCraftPublic": {
+    "hash": "ef8447d5ff72af04ae1155265395c75fe9ba67f97dbc9bf123a390487fed762f",
+    "summary": "BitCraft MMORPG 的开源服务器代码",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "Part-DB/Part-DB-server": {
+    "hash": "2851dd0bf0d2fe9ba27f6faf6ee8fa3d7ffa216ff171188c7c0f3729b2758bad",
+    "summary": "Part-DB 是一款开源库存管理系统，用于管理你的电子元器件",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "PHP-CS-Fixer/PHP-CS-Fixer": {
+    "hash": "a10fe287bc02f5bb3a5c516f7f6e9fd05c480bcdd33c1c6cf818a9d777daec8e",
+    "summary": "用于自动修复 PHP 编码标准问题的工具",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "yasirnoori/unslop-dashboard": {
+    "hash": "22fb7f90c1215d7f1cda548a5ad151575a719b292d811434792d3851c6a02fbc",
+    "summary": "一种 Claude 技能，可将使用 Vibecode 的仪表板转变为看起来经过精心设计的仪表板。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "iagoesteevezz/toysRust": {
+    "hash": "5e4b2fad94771d283a057c83f8f7a4075124358f25273551b9c1d55228087bec",
+    "summary": "一款轻量级的 Microsoft PowerToys 替代品，用 Rust 编写：42 款 Windows 实用工具集于一个小型进程中。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "Accio-org/SkyCUA": {
+    "hash": "73d99b2eff14f8a5b90c7192f32be6f3af45bcf789b41659e135c44dde378997",
+    "summary": "⚡ SkyCUA | 实时计算机使用——行动迅速，需要时再思考。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "Dafenxz0/blooddesk": {
+    "hash": "49cf36cad51803d636cac356761648acfd22ffd47789cfca619b514b21daf467",
+    "summary": "超快、内存安全的 AnyDesk/RustDesk 在 Blood 中焕然一新：1.2 MB 的单个二进制文件、5.4 MiB 的 RAM、64x64 脏块编码解码器、统一的 hbbs+hbbr 服务器、正式的 pkg/ 验证证明以及零安装的 60 FPS 浏览器查看器。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "Momentumicompact/Lossless-Scaling-Desktop": {
+    "hash": "db5f12f8ce1fdedc120ddd19b338f3926cebdf96ef039d3ced58562e9a0c10cc",
+    "summary": "Lossless Scaling 是一款多功能应用，可无损地调整图像和视频大小，支持多种格式和算法，同时确保在各种平台上以任何分辨率呈现清晰画质。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "achimala/superdream": {
+    "hash": "9563a9202a94ebf9ca7c21bb258a9130d035199464ceffad4ac90b9b489dd76f",
+    "summary": "一款为经典游戏赋予现代图形的 iOS 模拟器。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "koalabrezo/ValEngine": {
+    "hash": "9b08e8659d4a2f63b743e9dc17fa60c092a0983df188a64075b544ee1d7cc75e",
+    "summary": "一款免费、开源、由粉丝制作的《无畏契约》辅助工具，拥有自己的引擎。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "oleg-nair1992/native-instruments-rounds": {
+    "hash": "b94b1d2a83b26fe495ff7d092f583734209f97203b95035cc0ce5644d53b5a0b",
+    "summary": "Native Instruments Rounds；适用于 Windows 桌面的半模块化合成器插件；双振荡器引擎、调制音序和预设变形。声音设计师和电子音乐制作人。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "toyxyz/Anime-Character-AI-Guide": {
+    "hash": "4174b88df91b2857aa3885d5d06dd3be6d90b8b1f4bd7b491dd089a532acf608",
+    "summary": "面向 AI 智能体的 3D 动漫角色建模指南和 Face Lab 适配工具包。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "team-app49/waves-maserati-vx-1": {
+    "hash": "75e0a4357cb2f0f5ce931d1b46d8670891eba8e28b61e0fab610c73cebb18774",
+    "summary": "使用 Windows 版 Waves Maserati Vx 1 实时处理录音室级音频插件和虚拟乐器。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "Mervew2003/langgraph": {
+    "hash": "3e89fc914198fd99eaecb7729bf82122cedea6cb876c5e20165593153882fbe2",
+    "summary": "Langgraph；适用于 Python 的有状态多智能体编排框架；循环图工作流、带检查点的持久性和人机协同中断。构建 LLM 智能体管道的开发者。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "raquelnet/eventide-spring": {
+    "hash": "ac21c5742c7e24886b12f8f2b95caf6ff3de918c691bde6276db2c68e0af95f0",
+    "summary": "Eventide Spring 是一款混响插件，模拟老式吉他音箱中的物理弹簧混响箱，为任何 DAW 中的轨道增添滴水般的氛围。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
+  },
+  "marcohildebrandmh-ops/booca-all-sports": {
+    "hash": "99f7411e5337758ca2529536877baaedb44061bdd15dc5036b462296b0a82607",
+    "summary": "免费的 3D 人体运动图谱：一个肌肉模型（男性或女性），414 项运动，1928 个动作。在浏览器中实时查看哪些肌肉在工作。使用你自己的 AI（MCP + 技能）优化动作。适用于动画、游戏和学习。这不是医疗或训练建议，大多数肌肉值都是计算得出的。请阅读 DISCLAIMER.md。",
+    "at": "2027-01-02T14:46:11.934939+08:00"
   }
 }
